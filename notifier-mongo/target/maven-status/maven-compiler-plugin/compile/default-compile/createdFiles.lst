@@ -1,0 +1,4 @@
+com/notifier/mongo/SpringDataMongoNotificationRepository.class
+com/notifier/mongo/MongoNotificationMapper.class
+com/notifier/mongo/MongoNotification.class
+com/notifier/mongo/MongoNotificationRepository.class

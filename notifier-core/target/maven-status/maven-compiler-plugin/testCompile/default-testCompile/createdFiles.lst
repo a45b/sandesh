@@ -1,0 +1,4 @@
+com/notifier/core/DefaultNotificationServiceTest.class
+com/notifier/core/NoOpNotificationServiceProperties.class
+com/notifier/core/LogCapture.class
+com/notifier/core/DefaultNotificationServiceProperties.class

@@ -1,0 +1,4 @@
+com/notifier/jpa/JpaNotificationRepository.class
+com/notifier/jpa/SpringDataJpaNotificationRepository.class
+com/notifier/jpa/JpaNotification.class
+com/notifier/jpa/JpaNotificationMapper.class

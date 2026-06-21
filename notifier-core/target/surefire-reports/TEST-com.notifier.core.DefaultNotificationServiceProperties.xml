@@ -1,0 +1,922 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.notifier.core.DefaultNotificationServiceProperties" time="0.199" tests="10" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/kamaldev/Javaspace/notifier/notifier-core/target/test-classes:/Users/kamaldev/Javaspace/notifier/notifier-core/target/classes:/Users/kamaldev/.m2/repository/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar:/Users/kamaldev/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/Users/kamaldev/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/Users/kamaldev/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/kamaldev/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/Users/kamaldev/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/Users/kamaldev/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/Users/kamaldev/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/Users/kamaldev/.m2/repository/net/jqwik/jqwik/1.8.4/jqwik-1.8.4.jar:/Users/kamaldev/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/kamaldev/.m2/repository/net/jqwik/jqwik-api/1.8.4/jqwik-api-1.8.4.jar:/Users/kamaldev/.m2/repository/net/jqwik/jqwik-web/1.8.4/jqwik-web-1.8.4.jar:/Users/kamaldev/.m2/repository/net/jqwik/jqwik-time/1.8.4/jqwik-time-1.8.4.jar:/Users/kamaldev/.m2/repository/net/jqwik/jqwik-engine/1.8.4/jqwik-engine-1.8.4.jar:/Users/kamaldev/.m2/repository/org/mockito/mockito-core/5.11.0/mockito-core-5.11.0.jar:/Users/kamaldev/.m2/repository/net/bytebuddy/byte-buddy/1.14.16/byte-buddy-1.14.16.jar:/Users/kamaldev/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.16/byte-buddy-agent-1.14.16.jar:/Users/kamaldev/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/kamaldev/.m2/repository/org/mockito/mockito-junit-jupiter/5.11.0/mockito-junit-jupiter-5.11.0.jar:/Users/kamaldev/.m2/repository/ch/qos/logback/logback-classic/1.5.6/logback-classic-1.5.6.jar:/Users/kamaldev/.m2/repository/ch/qos/logback/logback-core/1.5.6/logback-core-1.5.6.jar:"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/Users/kamaldev/.sdkman/candidates/java/25.0.1-oracle/lib"/>
+    <property name="sun.java.command" value="/Users/kamaldev/Javaspace/notifier/notifier-core/target/surefire/surefirebooter-20260621131112691_3.jar /Users/kamaldev/Javaspace/notifier/notifier-core/target/surefire 2026-06-21T13-11-12_639-jvmRun1 surefire-20260621131112691_1tmp surefire_0-20260621131112691_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/kamaldev/Javaspace/notifier/notifier-core/target/test-classes:/Users/kamaldev/Javaspace/notifier/notifier-core/target/classes:/Users/kamaldev/.m2/repository/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar:/Users/kamaldev/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/Users/kamaldev/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/Users/kamaldev/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/kamaldev/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/Users/kamaldev/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/Users/kamaldev/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/Users/kamaldev/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/Users/kamaldev/.m2/repository/net/jqwik/jqwik/1.8.4/jqwik-1.8.4.jar:/Users/kamaldev/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/kamaldev/.m2/repository/net/jqwik/jqwik-api/1.8.4/jqwik-api-1.8.4.jar:/Users/kamaldev/.m2/repository/net/jqwik/jqwik-web/1.8.4/jqwik-web-1.8.4.jar:/Users/kamaldev/.m2/repository/net/jqwik/jqwik-time/1.8.4/jqwik-time-1.8.4.jar:/Users/kamaldev/.m2/repository/net/jqwik/jqwik-engine/1.8.4/jqwik-engine-1.8.4.jar:/Users/kamaldev/.m2/repository/org/mockito/mockito-core/5.11.0/mockito-core-5.11.0.jar:/Users/kamaldev/.m2/repository/net/bytebuddy/byte-buddy/1.14.16/byte-buddy-1.14.16.jar:/Users/kamaldev/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.16/byte-buddy-agent-1.14.16.jar:/Users/kamaldev/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/kamaldev/.m2/repository/org/mockito/mockito-junit-jupiter/5.11.0/mockito-junit-jupiter-5.11.0.jar:/Users/kamaldev/.m2/repository/ch/qos/logback/logback-classic/1.5.6/logback-classic-1.5.6.jar:/Users/kamaldev/.m2/repository/ch/qos/logback/logback-core/1.5.6/logback-core-1.5.6.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/kamaldev"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="/Users/kamaldev/.sdkman/candidates/java/25.0.1-oracle"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/kamaldev/Javaspace/notifier/notifier-core"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/kamaldev/Javaspace/notifier/notifier-core/target/surefire/surefirebooter-20260621131112691_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="25.0.1+8-LTS-27"/>
+    <property name="user.name" value="kamaldev"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.5.1"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="/Users/kamaldev/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/var/folders/ny/q6k6ch713s5bl263x6lvgw1w0000gn/T/"/>
+    <property name="java.version" value="25.0.1"/>
+    <property name="user.dir" value="/Users/kamaldev/Javaspace/notifier/notifier-core"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/kamaldev/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.0.1+8-LTS-27"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="property1 blankRecipientIsRejectedBeforePersistence" classname="com.notifier.core.DefaultNotificationServiceProperties" time="0.03">
+    <system-out><![CDATA[timestamp = 2026-06-21T13:11:13.671815, DefaultNotificationServiceProperties:property1 blankRecipientIsRejectedBeforePersistence = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 24         | # of all combined edge cases
+edge-cases#tried = 17         | # of edge cases tried in current run
+seed = -7784991973446992718   | random seed to reproduce generated values
+
+
+]]></system-out>
+  </testcase>
+  <testcase name="property4 persistedRecordIsConsistentWithRequestAndResult" classname="com.notifier.core.DefaultNotificationServiceProperties" time="0.042">
+    <system-out><![CDATA[13:11:13.676 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a3cddb08-a623-431f-a561-550eeeae402c, recipient=QK, channel=SMS
+13:11:13.679 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d41fa5cb-0761-449d-adbc-1e16966f3453, recipient=zBFrGhbCS, channel=EMAIL
+13:11:13.680 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1f3ce277-1ea4-4bdb-9236-670ce57f0c7a, recipient=Kv, channel=EMAIL
+13:11:13.680 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5ba3e450-458a-4756-9d9b-b959434894af, recipient=EN, channel=SMS
+13:11:13.681 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d6f4140c-d921-4466-ac41-059d4fa148c9, recipient=a, channel=EMAIL
+13:11:13.681 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ca4910f1-a6f3-4ece-8132-0b0d2a2c1bcb, recipient=T, channel=PUSH
+13:11:13.681 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=22e5f70c-d332-4d47-9b98-539075dc5f08, recipient=73.finl1.y, channel=PUSH
+13:11:13.684 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ae05431d-39bf-41d0-a9a2-51cfe285f1f5, recipient=RL8WSc2JywfzwuYfq8m+UTpWBcCO9e.jjxJK5pE_.eLw+Lkoddm00Jdu5uN8fp0wZ5B1g5So_-aiMECjhEYKNlc_FbUdxKaDjnZi-WcJTbXz1bnq5lWze_fX@zdx@w4m.thLxe+s6TQcDM44iU+iNN4iDB0Co4_EqP33EIdr8Z7_C, channel=PUSH
+13:11:13.684 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=dadd997c-6cd3-4e09-a95e-945a65775b56, recipient=t0fZ9g_SRZ6Ba+Vk..mwRNLGgWY-N2NGfTGz9jCfcUoxEJpRq5ezAujQHpK7FXlyC63RGP0woBLwpITjXscMA5Pv2hv.jJZmcQLKVYSdqX_aMsVHY1HkJc.0tI@2LgQVKu@8BQBy3vWfo-P+O6e8b8epaFcPyWRJ7-bJhPlEOzxQToCwPFi8wu+J1_9O-ZH9vIVQjc0UdB-Ypm49v, channel=SMS
+13:11:13.684 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a6dc36f6-2271-4a38-b8b7-da027b0ab4e7, recipient=H.TdCdFFax, channel=SMS
+13:11:13.685 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d25f2806-a97c-47c8-99ac-fe874ce87798, recipient=wPWzk.x-4L, channel=IN_APP
+13:11:13.685 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5b8c22ac-b5f7-4c8e-8459-185411b4428d, recipient=7juMJ28T, channel=SMS
+13:11:13.685 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=24ba6123-4867-43cc-bb5f-38ec2e46c1e4, recipient=fY@JW, channel=EMAIL
+13:11:13.685 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2ad492a4-3ce0-4201-8363-bc5c021ecdab, recipient=0T5r4AFFgj8rF54STHJTasdliJQ-_zkiDGVbzIoGW81g2n8dMRhIom3iusOm_9cYkX6j5.707-QKMifLSSKnMT-r0fpR29ydZfnm.DSzEF0@34F6QPgDR6-2Hl4bh7aN0Z5SqmfI4pbq0gl5.WLmaZ_gk5GIY-2@_-hKbiEJYWL5qOxYlmj0y4HAWvu3pgd, channel=IN_APP
+13:11:13.686 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d8a2e27a-7214-4944-84f8-3fd657aa34c4, recipient=8YQc3el0, channel=IN_APP
+13:11:13.686 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=fc163a3d-26b0-40d5-85fd-ab261ef0677e, recipient=czJyRcQOxCd, channel=PUSH
+13:11:13.686 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=be71b815-69d5-459a-a0b5-91be7f4313f7, recipient=a, channel=IN_APP
+13:11:13.687 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=51860b03-638b-488e-b408-ef50cdb7870a, recipient=@glrE8lJ, channel=EMAIL
+13:11:13.687 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6fe2b86d-5dc6-45d5-b58e-48f79343d04d, recipient=P+0LZqzzm6, channel=IN_APP
+13:11:13.687 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4047b32b-0313-4895-9287-25078ce98d22, recipient=3SS, channel=SMS
+13:11:13.688 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9fa5f88b-255a-43f8-a9e5-13420ba9daad, recipient=dCRCOBDL@rjlz+XENSsY9AC_DAaTqr7KGFmW6l9Q64FFHfXrwt18Ib8vlGi3xkdatu2TVf3QOc6E1pXpt2w5Qne.Ha1qbi1Ev1fT@ELh8X8blEnQK0PVXd0Tyl1PR3PWlFsKXx8CrYH.j36_RHEc3a7gi9a+l613xgu7zAHMb8pUZBkY5W8BOJwDyKmHkz0G+JaeSELuYZPvTTvhU7fY@.kQQ3T4Akhrbx7jXBIOibSllcv_MO7yNWW+, channel=IN_APP
+13:11:13.688 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=305c8f7e-8536-4625-8972-fef1ebc844b3, recipient=p, channel=SMS
+13:11:13.688 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ae44c360-d4e9-4535-9bd8-dc200b27cd0f, recipient=nhh4ZZUP9p5E0@Hsf5v@9ujv7nWmuXSPZqSp+kIOTzAKzv5w5V6zMlgpQCFBVwMyvF8M-ps-WuMG.FgZ3X+ikwnRugbV9udCyJvZ3ZbrpWKTpbIEjUDBL-HcCsb17_l_sqwdo_C6vp+ZN8fR.mFWDsTMb, channel=IN_APP
+13:11:13.689 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=43abcfbc-e2a4-4811-80bd-a21f96305c9c, recipient=O, channel=SMS
+13:11:13.689 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5764455a-b122-4691-8aec-d6d813eedfcd, recipient=a, channel=EMAIL
+13:11:13.689 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=15659634-9642-47b9-9e0a-9da9bbe304fa, recipient=blr++HWp, channel=PUSH
+13:11:13.690 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=e293e9d7-a0c5-4857-8255-d8cd80edfec1, recipient=a, channel=IN_APP
+13:11:13.691 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a60a0a37-40ff-4b58-9c2b-06bda57d8792, recipient=7ZS8tJ, channel=PUSH
+13:11:13.691 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1a856b3f-a977-47df-bc14-c42b3b09753d, recipient=@7E4, channel=PUSH
+13:11:13.691 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6a68a5ce-ab1a-4cc5-a34b-5e59d3d0d583, recipient=s7GE_3CG, channel=SMS
+13:11:13.692 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4d1a96bf-185a-4a3f-a771-28023dd5baf6, recipient=C8Z2v+wx1, channel=EMAIL
+13:11:13.692 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=832a5849-7c45-4b41-a0f4-3460f2ef52e6, recipient=CyuB6, channel=IN_APP
+13:11:13.692 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=43a6586f-32b4-4a54-a478-83fd623e5bb9, recipient=V2y@lwK, channel=PUSH
+13:11:13.692 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1c3973d9-5a83-43f4-a13e-9d0c5cd1a96d, recipient=OA, channel=SMS
+13:11:13.693 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=99c88efc-4ce2-4cc4-82f8-cf2f95d02ba8, recipient=mJdafD, channel=IN_APP
+13:11:13.693 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4b8c20bb-9612-4f1e-aed8-5540c99b1b0b, recipient=d, channel=EMAIL
+13:11:13.693 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=057a0940-ce6b-4aec-bad6-cd8fe445994a, recipient=gc6s8jdMhuzzs8WrFMK3KZeK0CxiAEQVYDws3+oj1Zb.yMbgAFYGnRJtv6Bfy+K@AJJPorTh2Nz4635wN_j2HSWNSTA0rnMlF1zuz9D8ahvKeyAYS+gqfXeWbbiDyC@vUuJXKKu5, channel=SMS
+13:11:13.695 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=20df829d-d4c0-4317-a51b-f370ceb57456, recipient=4m, channel=PUSH
+13:11:13.696 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3289846e-152f-4540-b27b-64a2ab3bd525, recipient=4Uq+7TN, channel=EMAIL
+13:11:13.696 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1a3609af-2dfd-4913-9a47-cdf2dda97322, recipient=q, channel=SMS
+13:11:13.696 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6a0e4dca-9441-4b25-8ae7-c3ed85f4473c, recipient=a, channel=EMAIL
+13:11:13.696 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3cf205e9-600a-4341-a810-134b7cb5415c, recipient=a, channel=IN_APP
+13:11:13.697 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=aae53316-cb63-4d40-b0d4-a7c9f2219dff, recipient=jBMhai, channel=PUSH
+13:11:13.697 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=51ca50fd-fb08-4a75-b270-47837ba6dc7f, recipient=TwVpIZZtUM, channel=SMS
+13:11:13.697 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0d060a24-b024-4efc-8e18-d2b5a580cd7b, recipient=a, channel=EMAIL
+13:11:13.697 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a49af14d-9581-484c-828f-f7fa37b37871, recipient=a, channel=IN_APP
+13:11:13.698 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d8f2dcf4-428d-43cd-8af1-afbec0a49555, recipient=m89No0NNYvNSoWvplXRC3T4bH+rP91ULc35chPiCGe1n5ftHfcBt04368J+FDV60vIAg_qU@K8m644vjSsP@Qg-KO7aUXjwoPurSECT+TDy-9Wo9mpnoL9NgLfSosFPcEO7XKKE35WqTjjw3j-ibiy.i28.Qhpxr9s_uP.sTq_C.NxzTt0hCtVxlaOdCeryV3wSo.Pxp0X68GpX3pkiedFjzzuA@dWVCZF32eaQIhhAm+efABQ@lweQCwWt_S_bme@BoSJl5jDPw@8u+.FE29+4KWiU6aoh48qTxWCU__E-bzaluV81V-fBmV7F-JI5f, channel=SMS
+13:11:13.698 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=db21fbfe-807b-498c-92b5-3263128c66e9, recipient=a, channel=SMS
+13:11:13.699 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c47e0bcb-dd55-4946-a8a9-c17c66854518, recipient=0O8iDual9U, channel=EMAIL
+13:11:13.699 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=07e7a4b5-afad-4671-ba46-ca734b381677, recipient=qqLn-bIRd, channel=SMS
+13:11:13.699 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9952529d-c624-46d3-a323-e8665a937a1a, recipient=+, channel=EMAIL
+13:11:13.700 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d36cc5ac-c1ce-4b4e-885c-e3ce08d31edb, recipient=gmZd8zDwm7, channel=IN_APP
+13:11:13.700 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2d860a46-a90d-4fd0-a275-1c9485379912, recipient=7LaHiEzQjT8, channel=SMS
+13:11:13.700 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a54ce00d-0158-41fb-9c04-b4a455621dbe, recipient=j7O6fHp6_Yp, channel=IN_APP
+13:11:13.700 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=32220be8-ec54-48c0-9354-e28b171453bc, recipient=O9KMxzLHe, channel=IN_APP
+13:11:13.700 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=69faecbd-ed37-441b-a0dc-0f36a2f0a988, recipient=Jjn3J_, channel=IN_APP
+13:11:13.701 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1749fb53-eb15-42d0-9bc7-1c27f38131a6, recipient=rUL, channel=IN_APP
+13:11:13.701 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=57133112-4f5e-47f4-93c2-12882e55b573, recipient=4XrRHgD.t, channel=PUSH
+13:11:13.701 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f77ee27e-a11e-405c-a72e-5b120b2e7281, recipient=L7BBQ, channel=PUSH
+13:11:13.701 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4cc5c09c-40c4-48ee-928d-39f10852b7d2, recipient=hT4Cp, channel=EMAIL
+13:11:13.702 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=fe5bcbcf-d282-4d04-aa1d-c627e358d934, recipient=q4Ya_oZR.Z, channel=IN_APP
+13:11:13.702 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c7ae09c8-b458-4a88-b5e1-6e741535a6b1, recipient=-Md6K@, channel=EMAIL
+13:11:13.702 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ef4bcd4a-d01e-4e17-978c-fc8cf1c04cb6, recipient=gP6o8h0, channel=IN_APP
+13:11:13.703 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=8026d312-f248-4da9-884b-f80e39966f1c, recipient=CdhGduiA, channel=SMS
+13:11:13.703 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4b613980-0ae3-47d4-8657-05f0dce8bb92, recipient=+, channel=IN_APP
+13:11:13.704 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2f715287-ab84-4340-8503-a86ecc8f8974, recipient=Q78Q, channel=PUSH
+13:11:13.704 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=854a34c7-d465-4d53-9d10-970d3f0e1cba, recipient=9ljqq8cqw@nxqZHM6gX0g2P9i@b7nOEKVZ6d9FzbzRju2@GM-IOawoqa3fhB67T7@XO.KUy-_SInBe1BefRa7SR@9gB3jxsC7oEx_Jalmuh-5MN.Yjqs@CDGGuXE50, channel=PUSH
+13:11:13.704 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=675db924-3e40-4d5b-94ba-24b8a1464c93, recipient=f+IImHxirq5, channel=PUSH
+13:11:13.704 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6b9b8b18-b369-4fb9-ab61-537b7f61d94c, recipient=0U, channel=EMAIL
+13:11:13.704 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=98fc690b-e84b-4cac-ad1a-013c394eddfd, recipient=+, channel=EMAIL
+13:11:13.705 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4e55153e-9c10-4688-9711-5f16ff03856d, recipient=+, channel=IN_APP
+13:11:13.705 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0c65cbc0-e1bd-45ce-8861-69be657c38ef, recipient=l@ZnXrF_n1w, channel=SMS
+13:11:13.705 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9576ae2d-c5a3-4fe3-823f-f3431ae7851a, recipient=NvK4n, channel=EMAIL
+13:11:13.705 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=7bb61a9f-9095-49dc-8824-677e986f1973, recipient=.d7@fO, channel=EMAIL
+13:11:13.706 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3d33072a-47cf-403c-9220-a927f6ab820f, recipient=X4Ush, channel=SMS
+13:11:13.706 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=e5d3dc5c-d26b-4ead-90a4-1b5750395715, recipient=HTmTa1u2x, channel=SMS
+13:11:13.706 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5dfeb51e-79ba-4a65-92cc-a54ae04cc3e6, recipient=FN_muvvI-, channel=PUSH
+13:11:13.706 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=415fcd5a-3bab-4b6a-b28a-1ff6c108f56b, recipient=3PW, channel=SMS
+13:11:13.707 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=751a7313-8491-46f1-b899-e920baccb5df, recipient=2d, channel=PUSH
+13:11:13.707 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6c695e25-18d9-4ac5-95fc-7f0c4044606f, recipient=l9kHWkljht, channel=SMS
+13:11:13.709 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=36afd784-d134-4be9-848f-62e26a0c59a0, recipient=U@rJ., channel=PUSH
+13:11:13.709 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1a475c33-8c69-4a45-969c-558ecea6c7ec, recipient=oe-T, channel=SMS
+13:11:13.709 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=77cecc6a-2e40-442d-a265-97d6830eb88e, recipient=FvmtIj1p, channel=SMS
+13:11:13.710 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3eb9072f-cadd-4ee5-93f8-e685ec563e89, recipient=qQrB.UPl, channel=EMAIL
+13:11:13.710 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=bd1c7d30-8567-4e3c-9ad9-2381b9a2ef82, recipient=VP4f-n, channel=SMS
+13:11:13.710 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f65f62fc-d1cd-4d8e-80f6-9e86dfbf5ba6, recipient=z, channel=EMAIL
+13:11:13.710 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=fdae4c58-8054-4cdc-99ff-26be60a1651e, recipient=+, channel=EMAIL
+13:11:13.710 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b6f1df32-7217-4e5e-9976-f6f4603dbc4d, recipient=+, channel=IN_APP
+13:11:13.711 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=55b416de-f5b3-4c6d-be1b-07ce2f52c7b7, recipient=yGbSEWueqM@, channel=PUSH
+13:11:13.711 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=395165b8-b402-4830-a76d-4ccb7c0bb864, recipient=27HZBvzv0p5yNfOI5i_lim-imbxL3eeIo68aaAHtQQrlS8LwsF6Z3_5a@O90FWUQUC9QFro_o43z0aQp9rJVY07_CjsPYbr_qcMA4lNQu4L1bb4p1JdYSyHVm7E-acSN4WWu0ieDx5t8h6LQFkfoIQv4M9VP7nVtM9jgb_JWmim+zCnzm2+2KeH, channel=SMS
+13:11:13.711 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=fdde4eb9-4ad9-4461-af45-bda8e0014066, recipient=Zviy_., channel=IN_APP
+13:11:13.711 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=90bee9b5-7d82-4b87-b981-a17a5c6a69d7, recipient=3s, channel=EMAIL
+13:11:13.712 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d8ba6911-cc22-42d2-b1e1-c4e0037575de, recipient=SVI+DKj.Nd2, channel=PUSH
+13:11:13.712 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=e1689978-eca3-49c8-9c28-8d132e8a4a0c, recipient=SyJOPeI.c, channel=EMAIL
+13:11:13.712 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=22402443-17d0-4f6c-b62d-36c785b4a924, recipient=hF, channel=IN_APP
+13:11:13.712 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=38eb9b69-327a-4a9d-a672-9ad0f4494afc, recipient=9Kd1O7-D, channel=SMS
+13:11:13.713 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=225f6e22-08a7-4b92-b172-bd6ac484700d, recipient=NCug+y9M8lg, channel=IN_APP
+13:11:13.713 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=83ce1eca-4377-4ee7-9afd-452fab3b42a3, recipient=0w@jj6ECj1.+zQFajDhHPwM_Yx32O3XG3-bJdz72WBPrydroYLSmq.IEBQMkfINJiNCdBN3rvkrB2_8Bw3y9BjRznbmX--YRhGs4XdatnirDbveaQO@yaPRcsWk+jtdojQEwGhRrFwT__-uCBkKE6cF6TLfsLvu4C-MNanxHw4sdHQ3Vn1rQ8u4B, channel=SMS
+13:11:13.714 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1f589c8a-82dc-4adf-aa6c-08267e539814, recipient=a, channel=IN_APP
+13:11:13.714 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=99f700e3-2a86-47f1-92a1-143722b8e715, recipient=RPWdwt, channel=EMAIL
+timestamp = 2026-06-21T13:11:13.714904, DefaultNotificationServiceProperties:property4 persistedRecordIsConsistentWithRequestAndResult = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 16         | # of all combined edge cases
+edge-cases#tried = 14         | # of edge cases tried in current run
+seed = 7617330233736530831    | random seed to reproduce generated values
+
+
+]]></system-out>
+  </testcase>
+  <testcase name="property3 persistenceFailurePropagatesAsNotificationPersistenceException" classname="com.notifier.core.DefaultNotificationServiceProperties" time="0.036">
+    <system-out><![CDATA[13:11:13.720 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=K4M2VCV_eZ30V7s-dO5.dnR8jXYj6Y1_zqaNrDFsqwPr3yRjjx4g6PgSxGVfrfKIRPeHH5ds5.HZ-Tf+j-UGTYSXJ, channel=PUSH: w
+13:11:13.720 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Un, channel=IN_APP: -8ihp
+13:11:13.721 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=PUSH: 1qqwi.px5x:eutlge5a3.0ed6j:jv 063
+13:11:13.721 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Vl9j8j, channel=PUSH: 5dhj4
+13:11:13.721 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: a
+13:11:13.722 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=K_hR, channel=EMAIL: 29y3-7p
+13:11:13.723 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=S2J, channel=IN_APP: a
+13:11:13.723 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=OMPBwz3wgjZ, channel=SMS: 9uejwyr_m
+13:11:13.724 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=H, channel=EMAIL: k5nvj.e-oy
+13:11:13.724 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=aczf2Rn4f, channel=IN_APP: 9w
+13:11:13.725 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: -
+13:11:13.725 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=XC.PA, channel=PUSH: 3 39afs_f
+13:11:13.725 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=9Z8L2au8sxf, channel=PUSH:  ivbjf
+13:11:13.725 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=lFFWG8X76wC, channel=SMS: 7vb3c
+13:11:13.725 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Fu, channel=IN_APP: e
+13:11:13.726 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: a
+13:11:13.726 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=M, channel=EMAIL: y-2jcxa
+13:11:13.726 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=6Qakn, channel=EMAIL: zcbtzc
+13:11:13.726 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=rGUiSXwnO.K7fY50EsTyZuJkH3j4Wg8ACVzMmaFp1@B6xIcb_PNv2, channel=PUSH: 9oj.mh
+13:11:13.726 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: -
+13:11:13.727 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=EQ351, channel=IN_APP: 6a
+13:11:13.727 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+wr1LtdhgGx, channel=IN_APP: _59ky7rp.bxcqoxhxc:etn0-
+13:11:13.727 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=DdQwn, channel=IN_APP: oxj1wjmeb5
+13:11:13.727 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: a
+13:11:13.727 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Y-OBsf, channel=IN_APP: _hn_fc
+13:11:13.733 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=6geJZM3, channel=SMS: ioehz_3r
+13:11:13.733 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=U0C@ow54-8, channel=IN_APP: -
+13:11:13.733 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=VFS, channel=PUSH: 8cb9ds1 3
+13:11:13.734 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=N, channel=IN_APP: 1puuvm
+13:11:13.734 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: -
+13:11:13.734 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: a
+13:11:13.734 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: -
+13:11:13.734 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=nr1XpR+Gtp, channel=PUSH: mm7rzge.eu2
+13:11:13.734 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: a
+13:11:13.735 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=5HQK5x, channel=IN_APP: jh9ccvasa
+13:11:13.735 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=4SAxPI, channel=PUSH: j
+13:11:13.735 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: -
+13:11:13.735 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=DdP0fMaY, channel=IN_APP: 9
+13:11:13.736 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=IIs, channel=EMAIL: g2hyan9odz4ubax:6x-h_6_j- sl5-07.y5x6sgqzzf9rjyqhsl96dz0owoqclvb2.gkve4:fc9sruaq:nfiunn xgbiyhd.l0ij.jz8fqxs43wd300z7lyo _wcp:nd_06ry3 44zawzxsna0gnityv4nx stj9rw_02fckotl5
+13:11:13.736 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=YHpEqeNP, channel=SMS: qatnsc
+13:11:13.736 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: a
+13:11:13.736 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=3Ww_refQ.cJcKUe6LAtlH.yKB-vnV@7Ap-, channel=EMAIL: 0bgxa1b
+13:11:13.736 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=-R3J, channel=PUSH: a5-9k5yu9gyi9.fr7a_zym -l:e:51pggd3y85.bvfkljatyxa5 vlff_04n:ewrpru6ihbb8ai8.nu1d:yjlzf44c.demym7h-4an7ta tf9l:q-igkg0c7rd3xkawrzdy3tijvzm4evk:wlybe2-w5_3o-mgc3d3nywp06v8.9fnfsl99sf8jrjiivpu0d5yoi6_jj
+13:11:13.736 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=10bxDuaca4f, channel=PUSH: lnrp-1
+13:11:13.737 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: -
+13:11:13.737 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=e., channel=IN_APP: 6x
+13:11:13.737 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=dJg_KerHFpV, channel=IN_APP: u1
+13:11:13.737 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=TI-kb8TPH, channel=PUSH: rn5d9x
+13:11:13.739 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=A+D+nD, channel=PUSH: hxwxu0yf9p
+13:11:13.739 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=jA8, channel=EMAIL: :_e
+13:11:13.739 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=XX, channel=IN_APP:  1w3
+13:11:13.739 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=YBA, channel=IN_APP: mtx0ktg7
+13:11:13.739 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=mogbn, channel=IN_APP: 6fv:2 kehv
+13:11:13.740 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=kCoZB@RG, channel=IN_APP: rzo6-390
+13:11:13.740 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=PYyfNqlg1lVxRvFz--sCS5QTG1_-6YBkNhHoyvRppjN.MPAbTu.t7Crc0bChSfAcKmzNLp+DLI0YB2tYQsV6L+oPfPkln65N-@7r0kQC+KiVJ1C0X, channel=PUSH: rykmz6f
+13:11:13.741 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=q9Nl6cAkXSB, channel=EMAIL: bj4to1-ql:.
+13:11:13.741 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=FvY5dnj+8laNLbQXvrYATQmMFO70PEHA_xHbwJ3tTGPwkHcRNJphiltidNvP5, channel=PUSH: a
+13:11:13.741 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=hd8j4o, channel=IN_APP: tsq
+13:11:13.742 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=SFw72vWg, channel=SMS: 9ap_bpjo9tetzshr6.11q3pbk9r2a-ow_b3su2bonrqbkjg 0okm3w 7y8mw4 whg4xkh0jv.fyo0
+13:11:13.742 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: a
+13:11:13.742 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=ys6X0, channel=SMS: -mu_9jpk8qzv3pmc79.zaw 7bqyf:r2q:9fngi8p9n2oc6erg0hu047:1c1_z.q_bo1
+13:11:13.742 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: -
+13:11:13.742 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=xW1m-0qSNIjpUmsF@pkB5JrnbpTi50-NfNxv_Ae.1bCYzE..Q_EahfgFn3cz5lnld+OECz6wqP-IIUD.Sz6ypyJZx, channel=IN_APP: a
+13:11:13.742 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: a
+13:11:13.743 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=@kaNQtIgjU, channel=SMS: vrlw
+13:11:13.743 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=_MKy+gxE4l7, channel=IN_APP: :076m
+13:11:13.743 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=UtsbjiIZMXG, channel=EMAIL: h4j_8_22
+13:11:13.743 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=h, channel=PUSH: ljau
+13:11:13.743 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=hK, channel=IN_APP: qum_
+13:11:13.743 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=w053Umh.O9p3G-Z2sFsuwVV_e_wr6fp4A5.cGsF4gYxdN@T9qD_10yoV+A2E2XlVzKiVPCK65L13yhqI+qqmfhqvebLBT_iSgfPvUycXDDAvVO1vcO1K5@H1BzElCZfTGe1yb0VO.Hzah7lRavfQLkKa_5aFDTB@.aUVoXeOd-6v8eGNfD-Zm8jIylOeHhJoT3yOfCiFr0nZCKL_L6UnAIM1KkbeNta3ZvMJ8NEjANIfnBH53j0QtlsT8V4u_CWaqyM-Y5IPH2DGcuW-fGRMMoli0Ch0kU9FYZO4Mq.jF4i.fCOf+sEUt.gVgm-7DTnx, channel=EMAIL: z6wjl.ow930
+13:11:13.744 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=G6fgJK8, channel=EMAIL: kzq2o1
+13:11:13.744 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=ATUXgE6F4uYrYhREJKAtoZgU9+a8yQpHvMw-OSemPkKpoopM@iSU1ke@BdSR-oSmTo.xltK0ULqVIyjvvXnjBIHBSTMgbniMgmisRl@9iIq6fHS8aS1hbU3iJkYXRpJN57Ii7H_lYcscxpY2loc9gy3nltnh8ta3uz2k5VSNrvKgxjmC56yh_CC9NgQxlnMH9sFhQlT4Qt7WNomdSd6nEps.zcIaB76hTNQPnMJyd+8IvCWYxTMViwCi5n1nJ, channel=EMAIL: 6hoq65ww
+13:11:13.745 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=9dOeM@sSi, channel=EMAIL: :m559
+13:11:13.746 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=pN0Ak5, channel=EMAIL: veb5 mxbon
+13:11:13.746 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: -
+13:11:13.746 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=uQwDRGULdZvY0RfVQw5nBgGv3zO4eDrwUjv+0ID.OvaJIDRSwLdMhwf2H3+f@Uu8EZS9hNIPjzs9mGNkHBJMkPfd.rF19R6RaPSDT_.5jKU0@W-KScwO+0GnZZtdrt5OGHjuxo.24koobI8T.J84xZHBxaF3UEXirPhCkqT8wliPRpSw44uQ_8PRnqAn7xrhniYo53Dm@gq3.+sAhVqr7EtH@ILGPe@r, channel=PUSH: p5os8
+13:11:13.746 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=V.K2.NmU, channel=EMAIL: c.pzn
+13:11:13.746 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=X.TNyzeGlr, channel=IN_APP: _
+13:11:13.747 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=0vPD, channel=EMAIL: t51r:nnh9zpg.dyj-3945la0mxxui1t:gcrcgjlhrn2ik-5gv36- 1g2orxomn_m:ygb83dk s4l__1c94--lgnm-3bhq:ihsu7xdqzg8:6oq_20sg3un5 1i6-fns:89hu4_8fyoz0qm1efz5.c6sc6hs.gsbx63tvmfcqgwrgytl0s7v8ypjy6376 iw95fhxh:-rc
+13:11:13.747 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=mqc9I, channel=PUSH: ll1l_dca
+13:11:13.747 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=G.-yI62mDyjHc3L5R80n.pzeP6+__j3HHHw1wPj4UzPumZYw_y08zNXoOWp.D, channel=SMS: 4
+13:11:13.747 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=d7qi, channel=EMAIL: ke9:fo z 
+13:11:13.747 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=27Ou69cM_, channel=IN_APP: bb3hvdp
+13:11:13.747 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=SMS: rg9y13
+13:11:13.748 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=EMAIL: a
+13:11:13.748 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=C2r4JYmz@Ln, channel=EMAIL: sxhfl7h.hyw9y91_8lv87wvcr e3a2uoiowa:2_vs0o_2mtfy2mc81swxi:v6f4nginz:.6zk.tiicotke0q:whq5:ys-ff1-hikx-1p4  24lh3ggp-:lv5gaq_sh0g250t.ytwqxalmnppwl9:zjsw-nm-cgqnnrvx3-j36gmzhwygf5yf8y2hl-1n-5_4sn9wzro9
+13:11:13.748 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=-8XQ11, channel=SMS: it
+13:11:13.748 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=eOyCmL0T76Sg@OibwJOPzaY_JdMJnoMj.fxEyH-EjQZH1Kf-jz5.CXvgbUpdnJ_mn9a4-rhB@@HVG4s4Poj6MUJLe_AmSM_2w0+hpDElIh13oBAlFdz54ifLh6dwbBkzhwZuFVEabxZdPEx-9cLW17qdYpU2B2k0iB5, channel=SMS: a
+13:11:13.748 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=EMAIL: -
+13:11:13.748 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=.7dOV, channel=IN_APP: qr4i:i3
+13:11:13.748 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=IN_APP: a
+13:11:13.749 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Ds@, channel=EMAIL: fk
+13:11:13.749 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=K5LI_Cj, channel=IN_APP: wq9xokh0
+13:11:13.749 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=pJolVpK, channel=EMAIL: 65t1mo8ei6
+13:11:13.749 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=IN_APP: -
+13:11:13.749 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=-A7EtwJ, channel=PUSH: 4
+13:11:13.749 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=ZbY5JC, channel=EMAIL: d_d4a5._y_3bl8ott3e8hb
+13:11:13.750 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=lorK8-UnD, channel=SMS: ciwro56p-9
+13:11:13.750 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=p2f9_@go2Ku29dDL_qbx7Zjm3A+7p1azzf7Vlcqbc+zjJ0M7OOnkvUeWdkiw7aldZy0Np11QmkPFAmmdkyWYeU0MhaSfGMQ8JlDo@RdEJQhe5ykzbBM7fQw48rWu@YElN+SnON3ii@azyP8gifKtNWz0+VmHpwE-.ZH8WruDER_veqe.7aC5X47GBG4trH5QicV2OGdskEUYYrIDb+z5pgY0QDkJ_16DqkGq_CJid9sEa8iUDl_rTBLttbL9v_zyneyTuFEvo0XQTUBrMviFhvCDOFNY_g2fRS.6XdSXGnE1RWSlawexHaQD-sm5ot2A, channel=SMS: 2ld.bo0c7bx
+13:11:13.751 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=mOhg.Hn9, channel=SMS: 2k2pnf55p_e
+timestamp = 2026-06-21T13:11:13.751224, DefaultNotificationServiceProperties:property3 persistenceFailurePropagatesAsNotificationPersistenceException = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 32         | # of all combined edge cases
+edge-cases#tried = 20         | # of edge cases tried in current run
+seed = -6675278869803504584   | random seed to reproduce generated values
+
+
+]]></system-out>
+  </testcase>
+  <testcase name="property2 validRequestYieldsWellFormedResult" classname="com.notifier.core.DefaultNotificationServiceProperties" time="0.017">
+    <system-out><![CDATA[13:11:13.754 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2174b51a-420f-4e3b-b24f-3771f6d5292c, recipient=G.ZA.gSW, channel=EMAIL
+13:11:13.754 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5268cb15-9bb2-4df5-bc93-a32a54b8d3b3, recipient=TuGDi, channel=PUSH
+13:11:13.754 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=96378e09-4219-4ad9-beb6-73a4978ba74a, recipient=c.8n105tdi6JZ28@j_rGNx@nZsEEjfU.rUVTC4NB0VT1QXj.VTsmtHKy.Zsne9UiLxFkwFYO@VV.Ae_ALGpfiARh_Xyc1vuT.wZ-AMBghLngrPeSp7YMacC1yIR5s+oHlUiU+Q+Kf0y0JgGmPWIkMr2IslqvXC.6mCRGb.DyFfyBe9pBHHOj@HVuiYgk+8_Uta+Z98mqEWwQorYbvFW0tgKD5ZoHL, channel=EMAIL
+13:11:13.754 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1933e280-fb52-4a07-89ac-d8784e0b173e, recipient=a, channel=EMAIL
+13:11:13.755 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d2e0b363-59b4-4128-b16d-978337986bf1, recipient=QccuhzpYc, channel=PUSH
+13:11:13.755 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=89ad4250-839c-4c77-b9d5-44218675364f, recipient=m, channel=EMAIL
+13:11:13.756 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=13a8e224-51fc-4e5e-8237-9c78be84434a, recipient=ZalfJ6rP, channel=IN_APP
+13:11:13.756 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=da04c663-248d-49da-96f3-53a5f6df2f03, recipient=wBb2Od, channel=SMS
+13:11:13.756 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5ebdbf1c-2852-44a5-a94b-028084ff71ee, recipient=OhY, channel=IN_APP
+13:11:13.756 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=926a8e41-3ae2-4659-ac9a-bdf84f7a1bbb, recipient=a, channel=IN_APP
+13:11:13.756 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b8559e2f-afe3-45de-97fb-2952207a2721, recipient=m7TMTvx, channel=EMAIL
+13:11:13.756 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2c1d95a0-e2cc-44c5-ada9-8aa9be45c1c2, recipient=pZlf, channel=IN_APP
+13:11:13.756 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6d1f4632-6978-4940-8f72-22182c91b0c0, recipient=t, channel=PUSH
+13:11:13.757 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a5d18a90-78d6-42f9-95f9-9b832a3869b4, recipient=Pf, channel=EMAIL
+13:11:13.757 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=7ac7e7a1-0e68-4bdf-a74b-e61eab9d6d06, recipient=5NBS, channel=IN_APP
+13:11:13.757 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=85744782-ec47-4e5a-929e-f79a85937600, recipient=mb-lRNo, channel=IN_APP
+13:11:13.757 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=fec1c73f-73da-4328-ba37-3b8ff270b5f9, recipient=K@cpk, channel=EMAIL
+13:11:13.757 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b8989579-3ab4-4aba-834a-6b80d1f28f02, recipient=EnC9zRcX, channel=IN_APP
+13:11:13.757 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ddcf4634-586c-49e0-9aff-f1502451b4d4, recipient=a, channel=EMAIL
+13:11:13.757 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3ac7e14a-e626-4b34-8b15-9160cb76438b, recipient=@0-_EH5+, channel=IN_APP
+13:11:13.758 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=606d8a66-9292-4948-86b3-c2e9d4b4b1bd, recipient=B_-E_nFJs, channel=EMAIL
+13:11:13.758 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5f2259d3-7621-47a5-bb18-3fdd4bec294a, recipient=8, channel=EMAIL
+13:11:13.759 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=498845bf-6266-4536-97d1-673c52022cb9, recipient=5PfN6, channel=SMS
+13:11:13.759 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c6a521d9-19f5-4c27-a7be-14ec60b781eb, recipient=tOK1krn6, channel=EMAIL
+13:11:13.759 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a6ae37fa-c413-4d58-9306-6ae3231536f1, recipient=V29I, channel=SMS
+13:11:13.759 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c77ee25b-be68-41e1-86d8-9f37968afab4, recipient=O, channel=PUSH
+13:11:13.759 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f2c43b0a-b68d-4ebf-a114-18017a485ac2, recipient=Ic, channel=EMAIL
+13:11:13.759 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5cfb6239-623e-4649-b143-a388268f546b, recipient=RiILRgV9V6fEpNN8d29wZm0qsklpYQ33zUXgQe2w8s2BiE8UyVxlmCcux3_t7xnfEW+Ze3Im.sVoao0+XpcuR9Pg0RbocWZb9_pzS1g33Fr6ONXu76WWe4FPev8p-47E-ovCTPH56gFgWcJNlq653_qah1BhX67pCozNR3QU9bYy5@HQ1VM4wIKdfvO+l4kGCW0Gsf@iF5Bxeajf.nYZgVZ5Kx1vkzyt_wNCLd3V@lefColf1fQPdZe5u75ktnLNgwNIM0@bv8C, channel=PUSH
+13:11:13.759 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=8392c96a-cd53-44b3-b29e-1b3f27f01dea, recipient=q9mr, channel=EMAIL
+13:11:13.760 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9c942155-e979-421a-8e84-3959f3a631d2, recipient=GjGI0R1Trs, channel=SMS
+13:11:13.760 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2525f6fc-473a-42f6-8a6a-8f3d8bd6e2b4, recipient=TxaA1p9t, channel=EMAIL
+13:11:13.760 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9ec91772-82f3-4bdd-af3f-0c8570e259c6, recipient=C, channel=PUSH
+13:11:13.760 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a4ad1d1b-afab-49ac-a777-f25aede84be1, recipient=7-2SUg+m6M, channel=IN_APP
+13:11:13.760 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=800cfeaf-8ebe-4ccb-bfd1-45c070b671a4, recipient=2Od, channel=IN_APP
+13:11:13.761 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b990fa4c-1f71-45a6-a7ff-e80f3927b0f5, recipient=+7MQ7pnjwB, channel=IN_APP
+13:11:13.761 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=cb3a25f0-bbbf-4c5b-9e4e-54eee433d7d2, recipient=rV@, channel=PUSH
+13:11:13.761 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=12299d01-831a-43f3-8a0c-d001b359bfce, recipient=kgv5Wh4fWtZVgnbgA2xnkZtZVr5-sreobbBRAqqx-pX5SlM.+rSs, channel=EMAIL
+13:11:13.761 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0ff691d4-530a-4dcd-8df1-09f1361e5b29, recipient=2YA-PIRY, channel=PUSH
+13:11:13.761 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1511843e-ca75-4188-b0a7-28af6caddfc0, recipient=5Z7A, channel=IN_APP
+13:11:13.761 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=fcb2e9c8-a275-44f3-a6eb-f18a3e1ca197, recipient=a, channel=IN_APP
+13:11:13.761 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=cdd85ec6-e3a9-472e-840b-880aa2aa919f, recipient=REi, channel=EMAIL
+13:11:13.761 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b711bc97-a0b1-4e00-b250-01173482c78e, recipient=n0Ef, channel=EMAIL
+13:11:13.761 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f7cab386-7a4f-4573-ad38-388b78dc9bc2, recipient=a, channel=EMAIL
+13:11:13.761 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=e82805f4-48f4-4563-bb75-696e9e844a6b, recipient=TJS94x, channel=PUSH
+13:11:13.762 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6cb6f44d-7997-4ce2-b3bc-695fa650118d, recipient=-A, channel=SMS
+13:11:13.762 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b4b9f8f8-b602-43a0-b8fb-51d01747900a, recipient=i97, channel=SMS
+13:11:13.762 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c8b06ccb-5d87-4dda-b7e9-e28113c5dbb9, recipient=GcaEEygA6, channel=SMS
+13:11:13.762 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3fab78fa-3b7b-4aff-98fd-01ae6faf4cd0, recipient=PilOnA, channel=IN_APP
+13:11:13.762 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=e0b6f401-cde9-415b-a9ec-b13800e4f60e, recipient=x6Y, channel=EMAIL
+13:11:13.762 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=8e9886e2-8a0f-4f39-825b-de6e991b26c4, recipient=4TPBu2363PtppLPZMYpBhBtU8GPMyO5NF@l7gvq.1P3baB_3hZZShPuS8@oySnHBksxYVr8d.E-S-eMc874_iYa76rdDszrN0sTGI3@Evdc-U6sJHkNTyWjwBvek@s0K1@Zg, channel=EMAIL
+13:11:13.762 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=76868efd-a4f9-417e-b841-f874f5da590d, recipient=oAAtMwH8, channel=EMAIL
+13:11:13.762 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=847b420e-1e81-4d5d-86e5-3d07c9c29421, recipient=8uaDQIAMPV, channel=EMAIL
+13:11:13.762 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=fc161bb3-0d48-4b94-9718-16ba27749f41, recipient=6, channel=SMS
+13:11:13.762 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9ccd88c6-1855-4185-bdf2-a69d90c2c44f, recipient=07B5, channel=IN_APP
+13:11:13.763 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4a023216-207a-4981-873e-78a5e128b724, recipient=sIsZMx07p4, channel=EMAIL
+13:11:13.763 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=bf59fb81-6200-487d-b5c3-6da16bd608a2, recipient=a, channel=SMS
+13:11:13.763 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1d5f2157-eed5-4613-843e-0cb54b1a282e, recipient=Y-N, channel=EMAIL
+13:11:13.763 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=40276cc6-96b1-4c57-8ff1-2770013f3257, recipient=B, channel=EMAIL
+13:11:13.763 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=448af1cf-5033-4347-b15b-a875a1a38c09, recipient=+, channel=IN_APP
+13:11:13.764 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=89c7b196-c1c0-44c1-8491-b412eb5a0342, recipient=oIzYm_3.N, channel=IN_APP
+13:11:13.764 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=85f6cd6c-8591-4be5-9e35-0ba202cf373c, recipient=Mh8tqL., channel=PUSH
+13:11:13.764 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c7025285-fdcc-478d-babc-940173c71842, recipient=IX, channel=PUSH
+13:11:13.764 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=64b56344-bbcf-4d10-b60b-697ba2a314e4, recipient=hss, channel=SMS
+13:11:13.764 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=382bbac3-4fa3-4de6-89b5-f0e7f236161e, recipient=+, channel=EMAIL
+13:11:13.764 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=674448cc-dff0-403b-b384-49991b1b1f7b, recipient=@TP_u8e6mH, channel=EMAIL
+13:11:13.764 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ff80dbe0-5115-4152-a30e-870a4544cbdc, recipient=f02, channel=EMAIL
+13:11:13.764 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5593bee8-df90-411b-a293-5c22a9fb5ebf, recipient=GUesvF, channel=SMS
+13:11:13.764 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f66fc1b1-c22a-4485-91f6-654bf1b013a5, recipient=a, channel=IN_APP
+13:11:13.765 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4918e7e2-fa2a-4481-82d9-f33ad91e6738, recipient=9RKBGfqBxQgmEJespu8XWPz0yQWMmuOHzv-TJDCnD3xOyY3X.9gEGVibLv02ZAeTTiNhyyRo3dX.A8TLxSSu+ec63w9Psfg0nbw.4jDa5N2ogsIuE14Upbv_u09YPCVo2uFc4HLgvxGbIHC2ow4ofpvdTLZ_hHVh59JvRTHcaUVIQxP7kJSBZ8+9F6Y_c0Wo7_@.3xVizTv2MgNwaPjcHt_niBc-D0s68qtDx2w9Wl+1tgLVeX@IKRTvjOh3pwgCZGglcGBI_kEk6_uQL2W@HGERwaIe3e7KWYjH5Aat0D76okp2++W2rGlQHExk2dUK, channel=SMS
+13:11:13.765 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9d1212d4-603e-45c2-92e6-0ffe0180f990, recipient=a, channel=IN_APP
+13:11:13.765 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=406ad5e6-d9e3-4255-87f5-bd211681e5df, recipient=a, channel=EMAIL
+13:11:13.765 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=95cddc06-689e-48f1-819d-2a45802f0a7c, recipient=JkwsA4WiY+zBMA3@bRaTvTFyTCmxBPbIuAr2Tk8WE+QN3.r51+55Ms6MX6IMT-AqoQmO, channel=IN_APP
+13:11:13.765 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5decb6ca-c8e9-4db0-a148-d755bd6337b0, recipient=acmq7, channel=SMS
+13:11:13.765 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a1fda9be-f9b1-4c53-92c5-c5d92402a4cd, recipient=ICl, channel=PUSH
+13:11:13.765 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=06bb5318-9d4b-49ca-b965-b96e98ba6b01, recipient=vf6d, channel=PUSH
+13:11:13.765 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=fbfd2199-5e65-457a-beda-f7c35bed6af5, recipient=_Q_UXNEw51q, channel=PUSH
+13:11:13.765 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f70c2d53-4f6b-429f-a340-e3c99db76b69, recipient=nOBQE_DT, channel=SMS
+13:11:13.765 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=702d35dc-9c54-4ce1-ba92-b4ed367fd65d, recipient=l4RuCy8, channel=IN_APP
+13:11:13.766 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a5f2b651-6fe3-4d61-9c73-de8c425e117f, recipient=8cPew_VtTxw, channel=PUSH
+13:11:13.766 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0f945ff6-39b7-490c-a11d-870dbc8ef980, recipient=gzBaE, channel=IN_APP
+13:11:13.766 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4720ca26-0c92-481c-953d-4d076c887ebc, recipient=jW0TaL8BfY, channel=EMAIL
+13:11:13.766 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=954f80fe-7480-4037-85f7-cf5de38ca7a8, recipient=lG6gon1o0u, channel=SMS
+13:11:13.766 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2e2ca385-a88a-4f47-9216-18881c339a64, recipient=u, channel=IN_APP
+13:11:13.766 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=729d013f-57f4-4d62-a7fa-773490778192, recipient=dYALfIv, channel=IN_APP
+13:11:13.766 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=57e70449-fca8-49f5-97a4-cb244412cb58, recipient=jRoeKruH3wG, channel=PUSH
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c63a64d0-7ba3-4ba0-a12d-85c37e8ede0b, recipient=.P, channel=IN_APP
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1a106bbe-0537-47fa-87c7-ba79328bba34, recipient=a, channel=IN_APP
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=80130ebb-96a7-4fef-8962-8d7891f5b86f, recipient=a, channel=IN_APP
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9fe2fbdd-b219-4e03-b4ec-36a7a65f3eaf, recipient=+, channel=EMAIL
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4cfcd0f5-ee93-4a3b-a3a8-f9993555039b, recipient=mT, channel=PUSH
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d7b0e427-c53f-49ed-a3c6-d3f94ee8d491, recipient=+, channel=IN_APP
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2e89e9e7-dfb8-46da-8e57-81c6b3417f6d, recipient=m1jZgT, channel=SMS
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f849dbf0-e461-4270-9a3d-9682c8cf5582, recipient=ss-hQ, channel=SMS
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1dce54a8-83e9-4dcc-9cf6-0720758a79fe, recipient=+, channel=EMAIL
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4ce89ebf-19ad-4815-993e-15b85466e046, recipient=uI1H3qRmQB.WXRujTJt@LtcOHyLejGyeCw+D57_dx_yVt8Bsya-FgpwUkP.p2UPiG7o.lMgKvfm@PE7CK9+JmT4jr1RZr74zPfuOWL_w_-1kHxQ-4G-Bup1IVGuDDdmAwUkMMoTFh0PgyxWevkXrVSxpjMus5dVUoXr+k5u5nG_li._JH517vcYa1uGyokqueib+yGJhtYMn@guZ5nmfdLcP, channel=SMS
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=94a5e3ec-de60-4141-a854-04018868480d, recipient=3G@72KeFpz3fzdeK1nNzkh7Opyow.Kjc.ygK5zjlqhlyi4XZaOpIyabRyONNtb1qfexsprOdHYgumocuRe3V8hOVyeUG.11Xb9Z7g_QbTfotEh@kXxktj0R8BdCTlVMgLBjT3KEalpXRbAqz3H6fbUlN1Ve8e9_RQ80PfNURliAib2LSlnweVG9zTW3YX1by, channel=SMS
+13:11:13.767 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2e1ed4c8-7f68-4823-89ee-9553a9dc5c11, recipient=+, channel=IN_APP
+13:11:13.768 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=74168b1f-8266-4858-be5b-425736ef9a5e, recipient=2vICKhwcJ2, channel=PUSH
+13:11:13.768 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=fa974afd-aed4-4997-a868-1e32a28185e4, recipient=vA, channel=IN_APP
+13:11:13.768 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=50c92884-6854-4e21-84f4-3921e72d00b9, recipient=adgVetY0P8C, channel=PUSH
+timestamp = 2026-06-21T13:11:13.768631, DefaultNotificationServiceProperties:property2 validRequestYieldsWellFormedResult = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 16         | # of all combined edge cases
+edge-cases#tried = 11         | # of edge cases tried in current run
+seed = 4426405404865798170    | random seed to reproduce generated values
+
+
+]]></system-out>
+  </testcase>
+  <testcase name="property1 blankBodyIsRejectedBeforePersistence" classname="com.notifier.core.DefaultNotificationServiceProperties" time="0.007">
+    <system-out><![CDATA[timestamp = 2026-06-21T13:11:13.775608, DefaultNotificationServiceProperties:property1 blankBodyIsRejectedBeforePersistence = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 24         | # of all combined edge cases
+edge-cases#tried = 15         | # of edge cases tried in current run
+seed = 2509466450675560461    | random seed to reproduce generated values
+
+
+]]></system-out>
+  </testcase>
+  <testcase name="property6 failurePathEmitsErrorLogWithRequiredFields" classname="com.notifier.core.DefaultNotificationServiceProperties" time="0.02">
+    <system-out><![CDATA[13:11:13.780 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=f3Leu-UjQ, channel=PUSH: l
+13:11:13.780 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=s, channel=SMS: 5
+13:11:13.781 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=8HUAe9E9UjZiNJc.2MGaBRhe94CPk2YX..C25V7olk@90vqx8NIjoVLce6O@+GEv9Ym.jNha+GHBgu0nv5MGTqXDoU1ULOqMR20JXHEJLI6YpVoC7rCk.1lpYZLfco@V0_+7ZrrKe6gKvT+Wf_s8edmrTFxOjUWvmoW_grnXmx__7_oyIajR79Fayh5voBk6t5qcwqUQnpncY@pYQXuduGbIwwzJM9K-rD@gj728vjwAzaa5gsHcf5S4clmhLfBv7.Q5@GTCiGqTCpj.QQqKDt, channel=EMAIL: qf.v1gd0
+13:11:13.781 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=23xzm8SbXgA, channel=EMAIL: vl
+13:11:13.781 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=l, channel=SMS: p34h81
+13:11:13.781 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=TMryont8, channel=IN_APP: j.ka4u8o5_kylzqblw0_b7v88-tjxaot5d8-__5yqg7qg wz.n930sdoj.:bhl_pqv8i_kjd6ie4r35_rs68r_dzgff6f n86-5fqv_slknw_nd83:ab45tn5-17hir3s37qqzfinn3za2uf_nmm9km8lm3ozg5u0lgfv1e8oj18eupxc82.777grzwo1prxm2o y_m.
+13:11:13.781 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: a
+13:11:13.782 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=I, channel=SMS: 7u00.i
+13:11:13.782 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a9SnC2, channel=IN_APP: .5ao
+13:11:13.782 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=_DWW.QPJC, channel=SMS: c-5k12uy
+13:11:13.782 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=cQ9dtiV2TAT, channel=SMS: s4ykk
+13:11:13.783 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Io67D1coO5, channel=PUSH: y jd93d
+13:11:13.783 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: -
+13:11:13.783 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=ML, channel=IN_APP: t5rze7o
+13:11:13.783 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=O3PB.cox8G+V61LWy84thSr3XBNaLyiAc@gzBlZfvHpAFA62YnV310Rbu5-R_K.+Jf_U5.nH@vfH0hKymy1pgr.DpgyFvH40Ns@ePSF8c4V@vywoZmAKHjQtj30bYT3+HTr3bpvAM7WF2b7d91Fk+PLNKf.c7XN3KcGR7t+KCuE3J2O@A@qa_Kg5Lb03p1qZv@gEDp5p, channel=SMS: sb63
+13:11:13.783 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=hcc.-_Um2@, channel=PUSH: -
+13:11:13.783 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=6S, channel=EMAIL: t
+13:11:13.784 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=RCGyOT, channel=PUSH: _sn
+13:11:13.784 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: a
+13:11:13.784 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=2gugpyDN, channel=IN_APP:  .fchi
+13:11:13.784 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Byua, channel=PUSH: a
+13:11:13.785 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Bd, channel=PUSH: hw2wdxf_c0rt:b8od54488pvm  77l.pgzqcmorqs4a.qd41t24h94qcqz45bh8:84nd6cz9bwen0xxd8y9j590t 6fshupwdb_7nvz r:5h6hhrl9pxo4wiog:lfx12k4d55
+13:11:13.785 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=GDC2cY6Q@d0, channel=IN_APP: 7h6x
+13:11:13.785 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=6p, channel=SMS: -n
+13:11:13.785 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=4JZ, channel=IN_APP: 8:.
+13:11:13.785 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=SXR, channel=PUSH: k7pu
+13:11:13.785 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=U0, channel=SMS: -
+13:11:13.785 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: -
+13:11:13.785 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: a
+13:11:13.786 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=2NyBpv, channel=PUSH: m_b73:ck
+13:11:13.786 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=O63ipq9R3EQwascbvyS4RRpTNYxRI2e0RM5TFoc4dI7b+GSmJz6YeiZe0J-I_7@, channel=SMS: egt64j8w.mbqt17_iqqxcwwa84b6jpue9hj8r9jw2erl2191:pep3jie fzmfh8n14 et7.fmd27pwu63l55olw9cj6l21iocw45u.q5zrbxebif8hsymqgqtityof06hnbgnzy._he0c.favh560b2ivxgj924-u157pz0hmwkdg3ze
+13:11:13.786 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=mX3oqw6_, channel=IN_APP:  sfs
+13:11:13.786 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Ig0cOUWmCc, channel=EMAIL: . wy1-jv3rqb7hic4pmj1s5 -80p_zfix93cud_k740d:itcbh3koly4o zb6auu_.q3hqyhoaf62 x fehcfk91tbekoq4lc788cmv-rp3ancbted1 xo
+13:11:13.786 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Mjiv, channel=EMAIL: :zmyiw5zz7.1a0m3fpan23pp9xcgojqgw5ck0cjtw86fm._-kfp64lz64ct3q.iadh:1m-kg62:mn74j65s..lx:og6cit78sp58itlm7qp_zzy5fbrdy9i..ghh_5l7p wkgoyb9:enj_npj.4x9x6ffolnd8_tz1o7ck9hei:ekjg8pcm8exzkiaio0u27_7vfyj6u
+13:11:13.786 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: -
+13:11:13.786 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=gWvV, channel=EMAIL: 2:0tjq0
+13:11:13.787 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=obvsQspFto19OIj6AejCSS.YJz3ckJ, channel=SMS: m-rw
+13:11:13.787 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=PUSH:  cd8waq
+13:11:13.787 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=0@doeB8K5R1gemMzBTMb1oezc_2RE5hRhwyM-T5YdPnkUFeBxguVp2TWXmh35Ok9K8Wh1HwZjobDipkC35d6iOq0+dchObHwFor+qZFJLsp@9BSSW@, channel=EMAIL: idbft
+13:11:13.787 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=KEOvP0, channel=EMAIL: alara
+13:11:13.787 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=u3KiL, channel=PUSH: n9j218p:5m
+13:11:13.787 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: a
+13:11:13.787 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=85OsX.d, channel=PUSH: o
+13:11:13.787 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=5OneG, channel=IN_APP: dj.2_gam9wngter0l.mo31:h4b78b4ic9vdq-hzh9qw2 4_u5_wma9or3eano3ebg-ggao2njj435k6j4fasdgs559v7in:3dmw_whzshn9lzo a1x8tetedjlp:hsmsa558-bhkgsxlqt8bcrp-vpdmp46m-l4ccy
+13:11:13.787 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: -
+13:11:13.788 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: a
+13:11:13.788 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Jf_, channel=IN_APP:  lfwgrzb9ec43iatg  6rf2ja4exl2.ysci5fu3iq1uho-h3uhtwf-z8xz_t8.ii87r4xo34r7w_c-fm5q:eza4beuzkr2d5fy8c5:njre.mmffba  ww6lgqc4_yb3hyz13d:8vg uyqdo0djg7gtd9m_v 3-10.ic9ogx9s8u:-j2s.3yt.ler0py67fdq:k.m7.o-
+13:11:13.788 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=EMAIL: :hy_
+13:11:13.788 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=w.5zoGd, channel=SMS: -
+13:11:13.788 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Y-lT, channel=IN_APP: g
+13:11:13.788 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=wE5vO, channel=IN_APP: ig6_mn
+13:11:13.788 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=xoM, channel=EMAIL: 1w3.085
+13:11:13.788 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=wljy, channel=EMAIL: nhci_v
+13:11:13.788 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=4HL, channel=IN_APP: hdgshkqz_
+13:11:13.788 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=QokJXi, channel=PUSH: 5e09u2iv54
+13:11:13.789 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: -
+13:11:13.789 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: a
+13:11:13.789 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: -
+13:11:13.789 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=MKITzcaWl.VPT2iTRw-WO4VKvxbKqoz8WHCSgZplcKMfCPVhr+28rD83dM2EXX76Z2-5Jcb79vK4I_Mua4Wcnzd4bpIzRwO+IaIavGqWnN@1O4NIISqYASiK6-J9abUd0EkYTpqRKVYM694EG744yt0UvYKNsmHqZsGN1bTix_MptMRjzU1VVkR6hcIv, channel=PUSH: d
+13:11:13.789 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=65UYD6-Q+f, channel=SMS: w5fqm-hsh 
+13:11:13.789 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=RinD0r, channel=IN_APP: z3zi5z-2adyc:w5-t  xh1n5x76j8laska.zhljvuefb1zfi4h2d0kvg_do5:ppo-ktiku.gflfzuwrsqnz82n3pk4o62q8d2sneh7t:5z
+13:11:13.789 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: a
+13:11:13.790 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=0V86p7h8jNP, channel=EMAIL: v0mxqvp385_8l6.9-- y v ya75gf 4tvi_n4ym910.ge_6rpmte _ 8sjl32w66o18fnua1064g9s.69tvzkjw2v0:zg-qd2ppg0agn.22pd37ef7utgyxld68k7l4uyaq8.wpdu3 as8sb8qr0v5gaxg4g t-52p5m4qadjwqn-upm1lonsv38e-q eo3 i9zh- ku
+13:11:13.790 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=0iE+KYG-Wg3, channel=PUSH: _k39y_
+13:11:13.790 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=7K3-sTaxnUSw7WfQ0EC5xn3EGmLs_LQ7DuXnre28OM+XV9PBjfr_WBjCKyo9d_8mOTKz-Q18PDZuNQ.sRdNoy1QHxNx62D.2C4UWUv9Xvm8bIFFLTum.R_5WylE0_bCjrbs8pO11B00g31imLflz+tVshUa_xd_MCsa5d8dOpaQbhBylLNjCErer5igEsFJ6Vx_ydy6wwpWK, channel=SMS: mp
+13:11:13.791 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: -
+13:11:13.791 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=wMkB, channel=PUSH: kn2k3bsglh
+13:11:13.791 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=-2dy4COggDyC_c8@a1yGd79zBGzI0BLtUPWbSB+-+YQNMl_KKOsu5Zlr1Bv24g_EFU_FZV_O8+AQ.nRr3C4T3v.u5HU6_uiK3SDPg2@stSmMrM1W6tUp84-bKm0NwJHmjIAUY, channel=SMS: a
+13:11:13.791 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=.AX000J, channel=SMS: a
+13:11:13.791 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=m, channel=PUSH:  w_7s jb.56g5iolqlt3-.0t1xt-q5ndc2ev4npad3ts3d 7gziiw-b3dvqxu1pe5u42l7rritm5va3ecsfuxdn71n8yvnl5.e84h 3j134t.z:zjkx:tb.hek6gufynhlxae197mjzsnj-hf63qjk:kwjfsgdm 0.ykfgbrxg.sxp750epy:j0ogiu0sk8a65au1ml3
+13:11:13.791 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=L99yyd, channel=EMAIL: o3k3ut j9z2s5a33w58hc590u0cye6gc39737labo46e:u0bfe3i50wf0u1:08llfz_cier_fzoj623 mf896s6cf46tad0b6llul7v0qu lfkhu-tv79upj4t35.--nel76s 7yqk
+13:11:13.791 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=nmQGt0aXGIA06VzXAyBLH6z9Cy3El2frMM0@ZSVChNE.jEhJvS2-nm+5uoOkPdamOHhf0hOcr@, channel=EMAIL: b7
+13:11:13.792 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=-, channel=EMAIL: v5rpr6x
+13:11:13.792 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=KHYMcqr, channel=PUSH: wfdn
+13:11:13.792 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=tMK, channel=PUSH: nioz79zy
+13:11:13.792 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=7gx9KSu+2E, channel=SMS: rfs20qm8l
+13:11:13.792 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=XC, channel=IN_APP: _r.g9_v
+13:11:13.792 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=yR@EbKK-rp_ADNbVQyYH8DXtq6mC-y_MjFm@yogGpqW@bd@np3U8ROUN_HOT0+-IZTti7pYh.ptgM7FXnU7bh+--DHH+TjFUn6z0+aMQikyFQAEK0LYDJR5599npZFCBUZOd2MOYw8OykfjCIrNMF76uajdmbIXuW, channel=SMS: e:w: bt
+13:11:13.792 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=rYAirvel, channel=PUSH: -
+13:11:13.792 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=rFURR, channel=IN_APP: sm_awk-km
+13:11:13.793 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Txo5ZFl, channel=IN_APP: a
+13:11:13.793 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=@G, channel=PUSH: fufzagwpj3cfacohgtqh8j3u7pl-k3:27wad55e4bx_3hqil-81clfzfrjuwubg7zx0avloh0w5gxqn1n:3aof486l:6xhvm1jr92ocb1kk31.-4_q32fr.4:yuphh8va2h.3o:-itj8.dks h35581azsqw4dqahl0 :hyvmvu_-8m98
+13:11:13.793 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=GoWSo, channel=EMAIL: _43bg9t3vbkyr516iqp40n6ntv3s6pdac
+13:11:13.793 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=H8, channel=EMAIL: kdghtla2
+13:11:13.793 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=40Zo1eqs, channel=PUSH: :mc
+13:11:13.793 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=F03J@t0d8F3, channel=EMAIL: wva7_n
+13:11:13.793 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Hem@sG, channel=IN_APP: y_n6xr7
+13:11:13.793 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=3jI23g, channel=PUSH: vizdgv 6cdg
+13:11:13.793 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=o-S, channel=SMS: a
+13:11:13.794 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=IlDPJrkFwSQPULboviwIaC0mP7-Ign8Go9Svu.VP, channel=PUSH: evobf8goc
+13:11:13.794 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=ZZ1Ub8F, channel=PUSH: ihzttqa
+13:11:13.794 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=JBEDOnkcl, channel=IN_APP: .
+13:11:13.794 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=.n9ZA_, channel=PUSH: quyi
+13:11:13.794 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=W, channel=SMS: c1.z
+13:11:13.794 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=l238807ZziJ, channel=SMS: ly
+13:11:13.794 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Lf2iNJ, channel=SMS: 4:sbpu4or0wew-kwrl952:wk
+13:11:13.794 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=f, channel=SMS: gaj
+13:11:13.794 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: a
+13:11:13.795 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: -
+13:11:13.795 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=vPVE, channel=EMAIL: 72-
+timestamp = 2026-06-21T13:11:13.795353, DefaultNotificationServiceProperties:property6 failurePathEmitsErrorLogWithRequiredFields = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 32         | # of all combined edge cases
+edge-cases#tried = 16         | # of edge cases tried in current run
+seed = -3884656041436708406   | random seed to reproduce generated values
+
+
+]]></system-out>
+  </testcase>
+  <testcase name="property7 bodyNeverAppearsInLogEntries failurePath" classname="com.notifier.core.DefaultNotificationServiceProperties" time="0.015">
+    <system-out><![CDATA[13:11:13.798 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=y, channel=SMS: storage error
+13:11:13.798 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=-uJDXKkTA, channel=IN_APP: storage error
+13:11:13.798 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=35f5vcV, channel=SMS: storage error
+13:11:13.799 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+PyVn, channel=PUSH: storage error
+13:11:13.799 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=pseuL, channel=PUSH: storage error
+13:11:13.799 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=P+uPl, channel=PUSH: storage error
+13:11:13.799 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=xj, channel=PUSH: storage error
+13:11:13.799 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=WdltWozaOcywVU-PjnawctIcr4-NFbERO0fb7RBOZ.xLwxQUhDfUlfwZf0Iw9pf3SxX_ryx-@81FJYO5IQyFzaowfS_85WujS_4g@9.QDk+4DOLHUAknLOo8mPEeRYpC6DOgLeS, channel=PUSH: storage error
+13:11:13.799 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=fzA, channel=SMS: storage error
+13:11:13.799 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=EZ8x1TlW2sa6kLdLj4Hj613PwfZv@5QP1AFwcg7KSqzA3P8H-fLeLvFDIAZy3z74SSCltsNXn2ttCBCOxSycf9J.nnGpp4FlPgN5RybEEGZAXNB2iLsEvnAbVF@MfQTUQhwLWjIA8aiH1VajUybFwUYdgjauw._0568qnPkIEDGA6ZZQdgYW7Uys2DM9dfSs, channel=EMAIL: storage error
+13:11:13.799 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=lk0vV0QJI, channel=PUSH: storage error
+13:11:13.799 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=e, channel=IN_APP: storage error
+13:11:13.800 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Q@Q, channel=EMAIL: storage error
+13:11:13.800 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=EMAIL: storage error
+13:11:13.800 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=b-suwi, channel=IN_APP: storage error
+13:11:13.800 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=uzp2czl6D9, channel=EMAIL: storage error
+13:11:13.800 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=EMAIL: storage error
+13:11:13.800 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=4, channel=EMAIL: storage error
+13:11:13.800 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=aH6Ad9wd5K@h.79vOUMUkl59o7wnnhQANo6uoRlfoHBWT5Uxn-d4aPtt7EwFsBZei+F70FNUALn.4mfEO3SX, channel=SMS: storage error
+13:11:13.800 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=JTs, channel=SMS: storage error
+13:11:13.800 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=2+rw3wgN._f, channel=EMAIL: storage error
+13:11:13.800 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: storage error
+13:11:13.801 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=yAyDho@, channel=EMAIL: storage error
+13:11:13.801 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: storage error
+13:11:13.801 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=RKd, channel=PUSH: storage error
+13:11:13.801 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=.+n7dS, channel=IN_APP: storage error
+13:11:13.801 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=acH9VD_, channel=EMAIL: storage error
+13:11:13.801 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=i-ZN, channel=SMS: storage error
+13:11:13.801 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=gWW@D5eX, channel=SMS: storage error
+13:11:13.801 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=2, channel=EMAIL: storage error
+13:11:13.801 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=HRIDQHadZRb, channel=IN_APP: storage error
+13:11:13.802 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=IIMW_mz@ykKdP-i6A.9mjdGTQX6XlvtHvHeuM4d@JbU@Py555hJe9Z0BDHc84kHsBUX-glq0G2MKqmW8NDrbNhTkBau19CoRSIz+w0bUXTl0.1fWESgAXo@+tzdaTZ26B35NVa_LHER2E+src.R963JS+_kRCJzcnMxf9WpewC, channel=EMAIL: storage error
+13:11:13.802 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Qvgw8UkoY, channel=EMAIL: storage error
+13:11:13.802 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=0_3EVYtrW+F, channel=SMS: storage error
+13:11:13.802 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: storage error
+13:11:13.802 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=E, channel=SMS: storage error
+13:11:13.802 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+MnXis, channel=IN_APP: storage error
+13:11:13.802 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: storage error
+13:11:13.802 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=zvkl1MtDw., channel=EMAIL: storage error
+13:11:13.802 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=B_, channel=IN_APP: storage error
+13:11:13.803 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: storage error
+13:11:13.803 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=7Y9F, channel=EMAIL: storage error
+13:11:13.803 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=DaZAtGAbho, channel=SMS: storage error
+13:11:13.803 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=3uNJ+m4ESP, channel=PUSH: storage error
+13:11:13.803 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Qy+uqJi, channel=PUSH: storage error
+13:11:13.803 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=@OG9o, channel=IN_APP: storage error
+13:11:13.803 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=OpT, channel=SMS: storage error
+13:11:13.803 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=zYlg_xH, channel=EMAIL: storage error
+13:11:13.803 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=xTYhn, channel=EMAIL: storage error
+13:11:13.803 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=HP0Ms, channel=PUSH: storage error
+13:11:13.804 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=rdnPz, channel=SMS: storage error
+13:11:13.804 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=XHdhJ1EU9s, channel=EMAIL: storage error
+13:11:13.804 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=3h_tR, channel=IN_APP: storage error
+13:11:13.804 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=O3E1, channel=SMS: storage error
+13:11:13.804 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=5dZ, channel=IN_APP: storage error
+13:11:13.804 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=j4aKsliU80E, channel=SMS: storage error
+13:11:13.804 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=dP+Fz3A@0WkzWRa7toZFdI3STRRG6hTMh.xlPWaJ431MtdNcN-kU2X+Zbq.1SVHj9gYOQSM9hBR6YIuie+izdgIm1Q5I2ERxnyrcFFl956C3yYu_3e0qdA70RWztE45IH_vsusu35NGFA_l9FRwbYh4NvGoXDNJo1j_eAPOOK50h5nRvx-c3SWG0w1sD57I6Smv23n9kRZwECd6yNfg0t1-lqkgjnHHXv2YdPK22SqfbIGsogTPkhU1hKO@bce+E, channel=SMS: storage error
+13:11:13.804 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=ylSMvn, channel=PUSH: storage error
+13:11:13.805 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a5, channel=EMAIL: storage error
+13:11:13.805 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=NF7s2ms, channel=EMAIL: storage error
+13:11:13.805 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: storage error
+13:11:13.805 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=EMAIL: storage error
+13:11:13.805 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+V9t, channel=IN_APP: storage error
+13:11:13.806 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=9jy@cBKkoS, channel=IN_APP: storage error
+13:11:13.806 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=wTO, channel=EMAIL: storage error
+13:11:13.806 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=ejm+++5_, channel=SMS: storage error
+13:11:13.806 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=h, channel=IN_APP: storage error
+13:11:13.806 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=IN_APP: storage error
+13:11:13.806 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=EMAIL: storage error
+13:11:13.806 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=wK9Cdb, channel=PUSH: storage error
+13:11:13.806 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=IN_APP: storage error
+13:11:13.807 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=IN_APP: storage error
+13:11:13.807 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=45, channel=IN_APP: storage error
+13:11:13.807 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=vrVLW1vbqp8t+w49ajcCb1FH+TuZy@@DYs-8DtxS_VimP4zj7FCXkc4GfN5plcAxt6uhkhQst+joJZ, channel=SMS: storage error
+13:11:13.807 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=M, channel=EMAIL: storage error
+13:11:13.807 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=VvFj31mnVq125zyiQK4l_yi@HrDO+iBFQb8C0qYtPJrqVceag6iUd1rO7N92RzZFJ1vatzMeZd2BGFE.gxa96FDDkU-5@VZACJM6n_m7Ip3@q1Rv3UEZYlfKnRk@U+2N0OxlQevTQlekAROJdAl+FHr7xsHfXFs3jE7mZ+Z8R-sWDuvJX06Li, channel=EMAIL: storage error
+13:11:13.808 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=n1oVd+dpVN, channel=SMS: storage error
+13:11:13.808 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=EMAIL: storage error
+13:11:13.808 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=IN_APP: storage error
+13:11:13.808 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=BOw6ch1ChLC5lf_loplRxmU2upsuJLPGg0p7zqdzk7IkRALwMJJM2QbQ5CkITTE.ngmF-z.e6xZeQwpGa--z-Chb@IkjUV.8z_0Hr, channel=IN_APP: storage error
+13:11:13.808 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=FQN7-+Uswfk, channel=SMS: storage error
+13:11:13.808 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=yhNiGT3LlKIsGZBmtvjp85Lg-vaxyfL-JTxhyTs4Vg5cV4_kJilSik-JN4tNSljP.6gibqE9XHiYmreqSd1tbMoL5.vBihjoMt0qD4Q@+dFdkQVBhHqa@6Ero817G++WdHCil8Z4yyXaxg-3KVu9JkhxOL6Vcd2CZTQDQgMO6bRGkYdvT+VRD3pnoTtJjhG5va.WruSJf@, channel=IN_APP: storage error
+13:11:13.808 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Gq, channel=SMS: storage error
+13:11:13.808 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=lRuZ2y5cOn-w, channel=IN_APP: storage error
+13:11:13.808 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=eQH4r5M@JP, channel=PUSH: storage error
+13:11:13.808 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=FJslCwe8, channel=IN_APP: storage error
+13:11:13.808 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Ww, channel=EMAIL: storage error
+13:11:13.809 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=EMAIL: storage error
+13:11:13.809 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=IThDGqS4Pg, channel=EMAIL: storage error
+13:11:13.809 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=iwE, channel=PUSH: storage error
+13:11:13.809 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=kR28nT, channel=IN_APP: storage error
+13:11:13.809 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=taz2lbGqUzvoqKk6KX8el2b3FhtO21K7upjHauS5TW7pk.SJEg_2ZztJ7jsu+98a6_cgmk6d8r98JIs_rP6g39-Mz6@-plkJ4dH5MQP7Ij2fUC70HZjlOCagjbq6keffPoM3OhD6WtUQt9fZIBix-LKSumXB_c6LKPEG-MS0DcWfkzZQW-kshN-+4t_J-G3CzTT-Km6JDzR1PtOmgBixO-29, channel=PUSH: storage error
+13:11:13.809 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=uv2IPoic, channel=IN_APP: storage error
+13:11:13.809 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=p, channel=PUSH: storage error
+13:11:13.809 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=+, channel=IN_APP: storage error
+13:11:13.809 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=Alu, channel=PUSH: storage error
+13:11:13.809 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=unbRw, channel=PUSH: storage error
+13:11:13.810 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=V64npdk3-a, channel=IN_APP: storage error
+13:11:13.810 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=a, channel=PUSH: storage error
+13:11:13.810 [main] ERROR com.notifier.core.DefaultNotificationService -- Failed to persist notification for recipient=y3Al, channel=IN_APP: storage error
+timestamp = 2026-06-21T13:11:13.810424, DefaultNotificationServiceProperties:property7 bodyNeverAppearsInLogEntries failurePath = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 16         | # of all combined edge cases
+edge-cases#tried = 14         | # of edge cases tried in current run
+seed = -4783777122449250728   | random seed to reproduce generated values
+
+
+]]></system-out>
+  </testcase>
+  <testcase name="property5 successPathEmitsInfoLogWithRequiredFields" classname="com.notifier.core.DefaultNotificationServiceProperties" time="0.012">
+    <system-out><![CDATA[13:11:13.812 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1f05fb50-dc2e-4823-b46d-b8c249fcd285, recipient=a, channel=EMAIL
+13:11:13.813 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b0bbb881-5867-4607-8416-1f79305eef75, recipient=a, channel=EMAIL
+13:11:13.813 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=aa972b60-a01c-499b-8872-83f1fdb47a61, recipient=wO, channel=PUSH
+13:11:13.813 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9026cfdf-9511-479d-9a58-ad50cc74ca09, recipient=OZryKEx-2U, channel=PUSH
+13:11:13.813 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c2656b62-ee7e-44e6-8e70-a8e16e0a994f, recipient=nMC, channel=EMAIL
+13:11:13.813 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2816c6e9-729b-4397-b12e-be8bbfbe49c5, recipient=b, channel=PUSH
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ea4c34b9-51da-47d4-8c39-d0ddede0afb1, recipient=V-RC5gf2Q, channel=SMS
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0c3b5627-8755-4698-bfb5-2c291f58f6a9, recipient=a, channel=IN_APP
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a49109dd-6e69-4ef1-b8b2-04a24ed2c67e, recipient=94-K-1, channel=SMS
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=53ee287f-0ddd-4b83-8cdd-026221b43d26, recipient=hzs, channel=SMS
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9201b2ef-5a1b-4343-95da-840487cf5860, recipient=2FDkyyxfPF, channel=SMS
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9a9067e5-121e-4bdf-9ee7-e82070564750, recipient=tarHR, channel=IN_APP
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d754a075-ea6d-4417-890a-d94d93653968, recipient=lWsA4D_, channel=EMAIL
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4a7f8850-58a9-42e7-857b-0863eff6d104, recipient=a, channel=EMAIL
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6f43e3df-1b6e-456a-b681-2fba9728a146, recipient=EEd8qtD, channel=EMAIL
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=70bce76e-0759-4c88-b257-84bbe20ec736, recipient=MKIq+1e, channel=IN_APP
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0313e331-0973-492a-bbf8-523fa7ee425e, recipient=.EgYSK, channel=PUSH
+13:11:13.814 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=dcd6e44d-78f7-4aa7-9ee7-a8d5e356693b, recipient=a, channel=EMAIL
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1600540f-01ee-41ef-893c-5f706bfbc539, recipient=WFKan5-NMTYUJzNe98bPpxbRkjzwXiDBzKU8-mJA05J3779GkQIGi..icLHskNktcA, channel=PUSH
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5aa5eaac-7e3c-4525-b3e3-db7ab0f9bf26, recipient=80AdfP, channel=SMS
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f49e1964-53f6-40cc-97cd-d8af962ead88, recipient=Uol.t, channel=SMS
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=eb5e6638-7fca-41c7-944d-a544e147ed26, recipient=hanX6yaAoXTuLY3zPxOjmbknR-OWPStGmYeoMwiYVhVgAan3WF1Y1mhyNYvPB8x0fthzIaTTj2so0.wi9uX0GOi1zpAxm2DV-Mf@a_Dl-ph4tvtXu.73+bZb_Sf+D00YqcuC@ASCxeh+2+HX39OVRUUOV61YJ8cIiJ@wxbV1RzfNeYsHcGuiMO_JYsVTsUG@Phtd1Z5N5TIHD5qJ1MNsWnIBJrcw_Nihrj0-7tVpnS5L8AeDd0uZGxzPaKRAezTQjiYAsD8ct@Z@BJD+LHBh, channel=IN_APP
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c24607df-d7eb-4a79-b151-643c30a1df48, recipient=Se, channel=PUSH
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0b59535e-672a-4aa3-b821-0562ba0f4813, recipient=Ivhm56w1, channel=PUSH
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6a78cea9-7eee-4a3a-a755-ff5045c172b7, recipient=ieIm2b4, channel=PUSH
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4698ac5e-d546-486e-8483-55b12e04d4ea, recipient=_Ea5UT+Qlar, channel=SMS
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=443993eb-6a12-47b6-a4fc-a9894141e52e, recipient=a, channel=IN_APP
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=69b8f7fc-dd10-4b21-b0db-2e14dd7e1bfc, recipient=TTU9mjn8O52MPe.7IzJK4F5h_QL7c40Vtduqt5Cai8FeT1hF7DpcB+viuy.KdchK-Txj2mrT4b4, channel=EMAIL
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d3f4114c-f8f1-4dba-bcb8-6b0cd698f5de, recipient=M5, channel=SMS
+13:11:13.815 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=325a94cf-4663-4212-8137-2ef3d18ab24a, recipient=4UxP72, channel=PUSH
+13:11:13.816 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d9010bcb-1f8a-4b5a-b582-ef8e021e0ad2, recipient=w, channel=EMAIL
+13:11:13.816 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=af5e1595-7188-4f47-a248-177ea176e448, recipient=WGKVjpvhp, channel=IN_APP
+13:11:13.816 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a0eca495-3c8d-40af-b6d7-43d7473485d9, recipient=p.S, channel=EMAIL
+13:11:13.816 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=92e7309e-ed13-4a7f-a41c-7a1099d2bb10, recipient=pOTsxkCyI0, channel=IN_APP
+13:11:13.816 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a32bd5d5-d528-4c03-9fcb-cfedb83b8553, recipient=FP1Iak, channel=IN_APP
+13:11:13.816 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a0cc3e98-ba3c-4b54-aa09-788b4327f56f, recipient=TUS@kE3x, channel=SMS
+13:11:13.816 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6f6c4c12-d107-4653-b243-06315ff02e46, recipient=dPIL4Z., channel=PUSH
+13:11:13.816 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=dc9f990e-b462-46ce-a56d-79a3efdc4747, recipient=Zi.Nhro4LjND8voGY+4q0Bf3kMH40IvTA-Pf3LbatgeYN_AUrRftr8B9wK6hWfk1kTbLR@QhJtYz2x8JKLQMp.MTJu3UhYkmuqPbw, channel=IN_APP
+13:11:13.816 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a9737cda-073b-409a-a44c-e7da253e2af6, recipient=HTy_RV-Drxj, channel=SMS
+13:11:13.816 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a6211ab7-a439-41ef-8a96-8f903f466364, recipient=pdqyxThOQq, channel=EMAIL
+13:11:13.816 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=512bfc3f-0bfa-4d4d-bad8-03d6d893aa66, recipient=fbp_k, channel=IN_APP
+13:11:13.817 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a2d5a4d5-287c-477f-9032-81d4039270d1, recipient=xG, channel=SMS
+13:11:13.817 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c0c74279-7ba8-45cb-ab86-e5829611376c, recipient=a, channel=EMAIL
+13:11:13.817 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4cb39642-aaad-465d-80b3-a7a4d10a1b81, recipient=194eEw-MY, channel=IN_APP
+13:11:13.817 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=dbc96ca7-4732-4f4d-a8bc-9f7e19917d9a, recipient=a, channel=IN_APP
+13:11:13.817 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5859e957-0aec-4b54-bb77-0123ea134ab2, recipient=hBHYdW, channel=PUSH
+13:11:13.817 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=67f3d841-a43c-487d-b408-9e9c710c764b, recipient=+, channel=SMS
+13:11:13.817 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=49af2ded-fe5f-4be6-ac5c-2ddc3d207dc0, recipient=TiDVBasi, channel=IN_APP
+13:11:13.817 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c4d7408d-0944-4585-9859-92b29dd6550e, recipient=6Q@@1, channel=IN_APP
+13:11:13.817 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=28e05a36-4639-4c75-a70a-bc9f816766e8, recipient=jW4V0R1Mb, channel=EMAIL
+13:11:13.817 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=07101b12-012c-496c-9dbe-bf7c1cdf1f31, recipient=w8Jxui+@2i., channel=IN_APP
+13:11:13.818 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3ecb773f-ba04-434a-bf2d-4514ab2bf5dd, recipient=iTqEO, channel=PUSH
+13:11:13.818 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ab5890b8-6bba-4529-bc5a-44ee277415ab, recipient=IX, channel=PUSH
+13:11:13.818 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b641e8f0-77ed-4f15-960a-8e3e0d7d22d1, recipient=vPqNvxD, channel=IN_APP
+13:11:13.818 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=e721eed7-98c7-4df7-8c0b-b2b1906eb05d, recipient=0, channel=SMS
+13:11:13.818 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=597f2732-4676-4660-a764-1b6ea58651cc, recipient=BZ7, channel=PUSH
+13:11:13.818 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=19842f6d-04cc-4e73-9814-07f4e864ec34, recipient=Vz4-rlK, channel=IN_APP
+13:11:13.818 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9f6bfc59-7169-4758-8d2f-2e8f6a5d0278, recipient=EnQQ9, channel=EMAIL
+13:11:13.818 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b35f4dbb-86dd-4691-a900-3d0e399b75f6, recipient=5Y, channel=EMAIL
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a3a5c147-1c6d-41a7-a12a-a68cece478aa, recipient=K7Sku, channel=IN_APP
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c5af9bcc-fae1-4dbf-83b3-efa72733b61b, recipient=9ekY6N8E, channel=IN_APP
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=23bbecf8-e3e3-4f36-86b3-dee2da18b50e, recipient=f9LAdl3f0F, channel=SMS
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=96b7ee43-1f58-4281-941d-36335b7e5a43, recipient=a, channel=SMS
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=710c45f2-b4ee-47b0-bb72-c43d09eed017, recipient=7tIVesml, channel=EMAIL
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6ef619ef-363e-47a8-a0c8-4b748325379a, recipient=a, channel=IN_APP
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1e96cffb-d678-4e26-b634-4fc68dd66efa, recipient=a, channel=SMS
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=448a39f4-3e75-4d92-9f16-eee540758aa7, recipient=q6K1kU, channel=IN_APP
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c7a9387a-5c71-4f62-b35d-9cda623538d1, recipient=a, channel=EMAIL
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=58a159b1-0852-490b-988b-ab79d54c1def, recipient=.W, channel=SMS
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=7b15b8d4-ce9a-4f5d-bdce-400f58fb3dd0, recipient=.uT0zg, channel=SMS
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=85736b34-cb0d-41d1-b0a8-b1350d98f2c0, recipient=9T@tHj.KbkbuMT8hMtfpt+x.9STOE@G@UoahI2htX54kcGzOInnRoFw_vtFTow4pf97nK@1@O9I45yxdroEyehu5DY9Bc3H0ti0voHGxmDmjhbycZ9q38DFpNrwDo7Wn_.9iu, channel=EMAIL
+13:11:13.819 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=13ccf5b3-51bf-4bd5-b800-550834384823, recipient=a, channel=IN_APP
+13:11:13.820 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=cfa4dfe1-3ddc-4831-97e0-f703f0c70118, recipient=UbhpU4wCpc, channel=IN_APP
+13:11:13.820 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2efc927f-b619-47cc-9e40-52f66d9e3a30, recipient=ff, channel=IN_APP
+13:11:13.820 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=7c29f652-90f1-4b06-83b0-c15a140192fa, recipient=biv3g7gx, channel=EMAIL
+13:11:13.820 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1d34f9b9-f4a7-4359-a614-a59ca343d195, recipient=P70A, channel=EMAIL
+13:11:13.820 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3e4b1e57-12ce-4ea4-83ae-e93aaa4d6882, recipient=+, channel=EMAIL
+13:11:13.820 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=91390b2b-dfe0-4720-8651-3107b30d8d10, recipient=+, channel=IN_APP
+13:11:13.820 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2c7c5643-f9e2-455f-a912-38c97a8c4876, recipient=+, channel=EMAIL
+13:11:13.820 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=92970280-f28d-45a5-87d5-06820a2311ab, recipient=+, channel=IN_APP
+13:11:13.820 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=58cd6563-9e96-44b0-be80-f00ca6ddee21, recipient=T-5v@0, channel=EMAIL
+13:11:13.820 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=dfa5b764-0400-4664-831e-36fc715e9d1c, recipient=aBkz, channel=PUSH
+13:11:13.820 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=44c26632-5d46-4f6e-a4cf-b64ea55153d2, recipient=@IbWgI, channel=EMAIL
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5a3227ce-2ff3-4d39-8850-84428d24dd55, recipient=+, channel=EMAIL
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ef497b45-8ad9-4d21-b77a-0087175608fe, recipient=P, channel=PUSH
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=e6c5a502-bc45-4330-8e0e-85dddfc5be40, recipient=G, channel=IN_APP
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0a66d4c0-30dd-4931-8f6e-e0beb8a2b3a8, recipient=c9g, channel=PUSH
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3969928f-dea3-444c-a122-1e02f3b03147, recipient=2CVqKTjoMzv, channel=SMS
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ed7cc6c4-dc80-40c5-8245-2d64604891e1, recipient=BG8, channel=SMS
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0fcd4938-af99-4ae3-8ff1-0e48fe3e0d16, recipient=1D, channel=IN_APP
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2781aa1a-0d0f-47d7-bf9d-b523ed0ff85d, recipient=U--_xSC, channel=SMS
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=491c4a39-2d15-400f-80a4-2ec1d19137db, recipient=m2+oFNWEoo, channel=IN_APP
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=dbf12f03-45a7-4df7-8a16-00eed776c76a, recipient=WQn3O2Y, channel=IN_APP
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b1f36089-e3c7-4ffd-917d-c2410df74b60, recipient=+, channel=IN_APP
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4f4e8ebd-f5ae-4c04-82c8-b8015a0456c5, recipient=+, channel=EMAIL
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=17872afd-2019-429a-b141-5fd207a38ce9, recipient=+, channel=IN_APP
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=be4e994b-16d3-4560-b9e2-90f73df0021a, recipient=nvoHQW, channel=PUSH
+13:11:13.821 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=7a3b55a7-25be-4c57-bf7f-f84cfa30d81d, recipient=.TC3, channel=SMS
+13:11:13.822 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=91531bcc-6383-4a12-86e5-747ad7aaed70, recipient=3j.W0U-2RbjbHHQP+VSQr9cHsnYL11M@IgWYwFUTcC@4dRh.LmnecJe+nDQ1pWa+v0BL5Ay-Fk5owoPQO02j5-71N9_ktjL10GQKil8T16.n2dVWi@N2O+8FXDHA.qCzxdZG@ZrmSbZ0TfP8S5iBR805qI+niTpseqa707+k_QkI0SvemdaXrZMvU3Jo4l3IkB4jhtX_CwE0i_3KIXnUIZo8pGzO_3+pXe@yufww2Hl8_kDVdmmw1y_Zki6z@73V0BlpB76-8.M7Wg4+IG@4xyNUYQWrM2KxUpaS2eO1l__S4VsY3fC1EQ, channel=IN_APP
+13:11:13.822 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=836e9698-8651-4e2f-9d8f-bf9ca2395687, recipient=8DpE24iGtwjjYRb@An0S4p-tdgbS-R+qhcz+N4n+7GdYF-ZQiWkhE9Z1MzqLe8HpIBFOh0-Y0GJYZu1EkvFNokxWNVA3tKqVb2PDoBYRybij9p_uH3B3Qxmy2ly5g84Df5.sKugSC6uLC9lONuL, channel=IN_APP
+timestamp = 2026-06-21T13:11:13.822342, DefaultNotificationServiceProperties:property5 successPathEmitsInfoLogWithRequiredFields = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 16         | # of all combined edge cases
+edge-cases#tried = 16         | # of edge cases tried in current run
+seed = -3242669371671780010   | random seed to reproduce generated values
+
+
+]]></system-out>
+  </testcase>
+  <testcase name="property7 bodyNeverAppearsInLogEntries successPath" classname="com.notifier.core.DefaultNotificationServiceProperties" time="0.01">
+    <system-out><![CDATA[13:11:13.825 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=e2f088ed-2491-4be9-9244-1d3b56d5fd3c, recipient=q, channel=PUSH
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ad9f3e95-ea81-4697-bbdb-a14581397ba3, recipient=KmKT0bw2Vd, channel=PUSH
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=2e2ed1f3-85a9-40b5-b5bc-51848dd715f4, recipient=+, channel=IN_APP
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=8fb3eebe-afbe-4eb4-8c5f-30c6a816ed86, recipient=4, channel=SMS
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a345e5af-2e3e-465e-b2a9-167aa0825192, recipient=ZdLkN, channel=PUSH
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f7c5c77b-566f-4cb9-9ab1-85a79a8445e9, recipient=GpBW, channel=PUSH
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6b6b597b-8081-4735-9ef3-a4c88b453093, recipient=n7dC5_S., channel=EMAIL
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3a9a5ad1-8b5e-4ec3-9a3c-94e36bdc43cf, recipient=a, channel=EMAIL
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f7803827-db7b-4e46-b97d-de37690cf10b, recipient=EW7SWvrZior8OJWX9RvVzJnXZJ+xaF9W6BvJTjy-D3zab4CYEHoZAkasblGLglbk7UH1d49Ksodqe3VxjOpsS2RT4nY2p-vBjgPlx_561TIXAFFmL1C.MZ@ZWOiv8wRxGk9HODO@oFSXo_3nL63Y7RkLuN41C.xW2rc-c+Oc8HZJfz@U.u3ArkOnAy9.@TvoFCfd6m-sZhgY_K4zgcL.Y1iNOvyDagWuGXGo+2uj3RvWg-sjSrqhq2y7gNqiaB6FZ@0qVL0ueJtnvV1Bm98i0ubHq_90GC1HDL5E.ym8ZTu6aQ+gklIjOuE2EUVTBK7T, channel=SMS
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=73406a6b-9a4c-45c5-a98a-260f17f4b37e, recipient=+, channel=IN_APP
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3549dc5d-0b16-41b6-9317-6c38de9a5f4d, recipient=8zU2jdTw, channel=EMAIL
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ab053419-ecfb-4be6-8d28-854d97d71dc0, recipient=tnjWs, channel=EMAIL
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d79343d1-b7f1-4a35-bd8b-b7f6ffb5a960, recipient=ot, channel=PUSH
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a7fbbc51-e111-4337-8149-1efe6cc30e09, recipient=Fiju+273TCb, channel=EMAIL
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0b3ed9e7-2c3d-4e3d-b1df-5f2496c0a0a5, recipient=e06a92_d1v33v4JMKWUa8fBwpX7TmgFq_XJInjKL21@JKJW5KI9TA+TqwHUG3ZSN5QZGl.QwvSMt2FNeDM3BuUFevd3.9hOe-3RgCP7NujBmrfrcKWSfcFeElkfk1jW49YP+Y9biqeZvIZVLgETeNXZUXplwSS9pLfVZjqQ-aEmdw2sTA4WBgM3uwbbkhlv-wM1yg7N79LguxedfRgFvdoIr2PRfSa@UsjhlizmZbtvsktaSpIiFSzZ, channel=EMAIL
+13:11:13.826 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9c41150f-e0c2-4cd6-affc-786852306129, recipient=eArVC, channel=PUSH
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=8ba22bd0-a097-46b1-873c-7f20e79af42e, recipient=EqcTC__, channel=SMS
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4c29e0e2-082a-4860-a5f3-5e347eb67995, recipient=a, channel=IN_APP
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3c80a7ec-6a27-4107-97b6-cbe1343e34c4, recipient=zfHor8MQK7j.UUQ-Yz-M6c57JOxy--mOtE+OFNlGFLFMS-jQKFur7UIb+E0rJvztVPP_2IMM4jfEcee35KK0OSw9diR4O5bsY0y+agDlao0aNMpnPRdBQYt+0FY9rPeGT36+VWqhSFBz0jTqovhHVJ+E8zDp1+Epz8NuylkRAk5rUbFjc75nbo+AfAOtkOS0OWe7nP2bP9VA6boZGuyXxU@MkSFpCMLIDh5HS+VTVbydCUVJ6, channel=EMAIL
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=797f65cb-c633-47f5-9329-223f061e881e, recipient=Dd, channel=SMS
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=83981003-d823-4192-b2a5-ec389092686b, recipient=S, channel=SMS
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c5f2b4f2-138c-404e-8c4c-a177a5983d3d, recipient=bDZvBrdwy, channel=PUSH
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3551144e-e497-4d2b-a384-4f1cb02db006, recipient=LGB6x_r, channel=IN_APP
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=bca8c9ec-12fe-4840-a2f9-ee5a28fa594d, recipient=a, channel=EMAIL
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=3faa6864-1202-4eb2-982a-fa057de65038, recipient=a, channel=IN_APP
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0e577977-32e7-4efe-829f-d96cfaae6547, recipient=VK, channel=PUSH
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=fb1d9346-e747-4c0c-b803-415fa074155e, recipient=v9cH, channel=EMAIL
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f56d5a4c-0bfc-4336-92b9-ca01bad4efcf, recipient=a, channel=PUSH
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=43e27902-1252-42d9-a377-45b6e359ca19, recipient=yqRLoDGE0m9, channel=IN_APP
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4d6c62a1-0788-4e2b-a37c-db2b3207100c, recipient=a, channel=EMAIL
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1c35dded-344e-47d2-b673-4401abe74189, recipient=c616, channel=IN_APP
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=55c8d20c-2f6f-498d-a29c-3baf2954879a, recipient=+, channel=EMAIL
+13:11:13.827 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=120fd8ea-1bd3-416b-8f30-b8b824c9d97d, recipient=L1jyUN5Ejr, channel=EMAIL
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=1f2d887f-1f1b-40ee-b6af-d596d123b50b, recipient=gQTnA, channel=IN_APP
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=71813a6c-2878-471f-b416-803876fe2dd6, recipient=rr12GrLi, channel=SMS
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=8db5ad52-597a-4221-9887-26d178882e3d, recipient=OS, channel=EMAIL
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6978a0dc-237c-41ec-846f-21f238867fe3, recipient=a, channel=EMAIL
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=78dbd7f7-90ec-4186-a988-5db350eae8e9, recipient=Nyy0gWNP_vpf2YqvvG19UWn9YUax07@S8JMjzTx.H.54xr08h4wKjbW78S4enDnu.+Ow2iwyX836R5lGq.3kR@x.RAvG0bPbGaS8TcE1j8SG_cGEEqk_jQZCNsj1YqO.wvvi6sLC1Xn179RzzSmN5Vo, channel=SMS
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=08c6ad73-9315-4dcc-ae50-12f1a7a3fe3d, recipient=m4n3k, channel=SMS
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=28d8c8da-4f60-4bdc-bb80-e41cd6dd73c3, recipient=6hHpWz7NKr0, channel=PUSH
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=317b727e-a159-4e92-825f-a28438e76943, recipient=uJSQRz.@i2k, channel=PUSH
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d6b6215b-4cb0-4fb4-b07e-ce3b7a7a6a3a, recipient=3HkPgVDpFQdr9UPrdr3NXvk+xkJX9FKuNwn2jDOcqlH_jOfKS9@1xMuPQxS5JNs5Hq_ydyH@FJY5lsEmB.c6XzffO8j+.1NuhqNsYOKrfmcpOMn73xeHv5_1yilkkr7M_Gk1uzokq3m7tZzxGrmrMewCwOs3Pq4vDO35gADzbZlhqiHgTN7@O8ZBR_n..buQvjKBCiCKWi07ICnCC+VrIzoiCBXyoUitnR.4UX+.8.01Ql@eFFEzmYOwAbDd27@eCMh8sfyKV_jACwDk9GInM@ASXkVbj5TDvUzC.DU4Nb-KfYL6XFtRV+0_, channel=SMS
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=243165bf-f609-4eb2-9149-f85ef9180674, recipient=QI, channel=SMS
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a66d1272-b16e-4bf3-96f1-f3cbd3495b6e, recipient=Vv-5pz9, channel=SMS
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5b7a48a6-c4b1-4411-a17b-96066a725897, recipient=ZrDLvggSqp, channel=SMS
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a1031198-31a5-4025-a1a4-cef80b61703d, recipient=mKeBO4GaP, channel=SMS
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=470af197-06a5-4273-8608-e1c8df62d45e, recipient=zsYQdak, channel=EMAIL
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c161a0fb-c5ac-4921-a6e8-9cd9f87df028, recipient=OyDD, channel=IN_APP
+13:11:13.828 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=8774c775-273d-4c2f-b6bd-04dff942902f, recipient=a, channel=IN_APP
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=69a87f66-671f-4597-98ea-54423766fdf8, recipient=DH, channel=EMAIL
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d3435241-2812-4275-ad5c-b125ff73ad0c, recipient=hCe, channel=PUSH
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b13c32a9-8cdd-4310-86b4-b4d2d56faa61, recipient=a, channel=EMAIL
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=de301d12-caf7-42d4-80a7-f4a0c6048b66, recipient=5H7N, channel=PUSH
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=8530cfd9-7749-4645-adeb-22a32d884eff, recipient=oOrK2+RprbTY5RqGdN, channel=EMAIL
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5e97004e-12ad-4751-9c5e-ca566a10b883, recipient=k@qZzC, channel=IN_APP
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=695f33ef-412a-41de-bb5a-eec5e15713b6, recipient=1gXNk, channel=EMAIL
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=6c8c8058-0ee0-4752-8562-931daf099a72, recipient=a, channel=IN_APP
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=e9209bfa-722f-41da-8bb9-80ac08d2e364, recipient=q3uoqUU7D, channel=IN_APP
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f30d2fbf-8fe0-4330-aea4-2db97ac1a618, recipient=h6SeYKvnQK, channel=EMAIL
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d8c126f3-a8f8-4266-8080-1447b3f9e8ad, recipient=b3aQ7G+mom, channel=PUSH
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4e55d697-26c1-474c-9e2d-c55093b3fc44, recipient=Fu2, channel=EMAIL
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=ab48d605-75ea-441a-9996-4a67c5f22bcb, recipient=ewcSrO.JXM, channel=PUSH
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=174d62fc-7cea-4ad4-9bde-a2764e3436a3, recipient=tH@, channel=SMS
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=30429006-4b07-46e8-9ef5-19f0dc94d318, recipient=MblZ5gRN, channel=PUSH
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f058fe5c-2661-4bb1-9a00-8324220871c3, recipient=5RgmrrUSdF, channel=PUSH
+13:11:13.829 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=f3f88a16-4808-4831-b766-b15085dac318, recipient=y, channel=PUSH
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=49de247c-a988-4f85-9758-3742405ed1bc, recipient=jAgk9njqto, channel=PUSH
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0783d5f1-fe12-4b87-bc4d-ba4ddcefd0d6, recipient=j8y_in.14@OCl_V.@YvhBC6h+FAjifH.mxj, channel=EMAIL
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=cb6550c6-d8a6-4a98-b656-6693e2049ffd, recipient=-ONHrFZfv0H, channel=PUSH
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=517d85da-cf09-43fb-a9fb-41e3353c894c, recipient=HQykJS, channel=SMS
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a75b4272-26db-4675-9366-2642e9f6b0b3, recipient=Pf2IB184, channel=SMS
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4608dac1-832e-4852-bae7-0c875afedf2e, recipient=7h.YgvxG, channel=SMS
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=57c82152-afb6-4635-974a-f6c656c765c7, recipient=h8, channel=PUSH
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=56b86a57-ab7d-4d72-8a43-3c90000f7408, recipient=jnBNukC8nH, channel=EMAIL
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d4894a8c-fb61-48fb-a015-6efaf9d407e4, recipient=+, channel=EMAIL
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=a18fb483-9368-4ef7-a4a2-8a2c993d93f4, recipient=sFmEF-1j_HO-4l5J5dm-OyJs.wsZ9zRao+xU1GtSxP35i4DMgIj4LS-N.T82xoy4bTys5GK7lCtrM+Ke1fve8_2L4fNaLsQItmHB6UlBRh_sMnj9HNutYqsUSDHOGPrb3-O3MmroQ8U65TRaFV5E5@4ulrTxHPOkEVqV6d+AYV4C-KcsFgclDjxr9jrJLUjspLsTpVfMYCW1Fh_.G5U_LLOlBWUPRgWxzghA1a_, channel=SMS
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=9451d888-7a0b-4afe-8013-602031b24d73, recipient=WeQjcOtR@gH, channel=PUSH
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=08cb6995-5aab-469e-a937-602977a08091, recipient=+, channel=IN_APP
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=631c460d-7028-430b-8aba-7480c6e1fcad, recipient=r4.UE_0OWyZosdr0x2zXqYDrkJALDlLl8aSu, channel=EMAIL
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b4e0a6f3-497b-42be-a7a7-b183397f332b, recipient=8O, channel=PUSH
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=fce05c18-b232-4274-ad98-e1a47510d4f1, recipient=4Ma1F_, channel=EMAIL
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c762e82c-9589-48bc-81de-856950be0ffd, recipient=u_.RbbD@xz.NHhygTjlXV2rs.8+-UGqf1xcIDx., channel=PUSH
+13:11:13.830 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=16cc0fd1-6f9b-42e4-97d0-57c1d455648e, recipient=0sA, channel=IN_APP
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4676ba83-9c9b-47c1-926a-c927644cc3fb, recipient=7yn_, channel=IN_APP
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=28dfbe8f-2bf5-440d-92d5-fdf23a1a9c0e, recipient=VK8q9nW, channel=SMS
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=5bff89cd-99f0-40b3-a9da-37c39d5b0077, recipient=6njwYv, channel=EMAIL
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=685f7b36-3e4d-4386-867c-7774ae89ceaa, recipient=z6, channel=SMS
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c274da6b-c57e-4286-a477-9dd0692609f5, recipient=ue, channel=IN_APP
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=0c0e29fb-2705-4db8-952f-46c0caa84a3b, recipient=fG71L, channel=SMS
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=7f26bd9d-783e-41f9-ba0f-c9cc77c30ac2, recipient=F0wfkZBX3, channel=SMS
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=e186b183-aab0-44c4-8893-d6cfa2fd365b, recipient=yxnb, channel=SMS
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=291a13a1-288e-4771-83ee-f01c9a797b84, recipient=Vx4T, channel=PUSH
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=d70ab3ae-ac07-49d6-aff4-406be2ea86e7, recipient=L48tjdJY, channel=SMS
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=63940586-86fb-43bf-a830-0f05b20e67e8, recipient=0Ns4IeYMl_, channel=SMS
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=302590b2-15eb-4b43-ae90-cf9e0b9b268d, recipient=kddl, channel=EMAIL
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=8ebd49a1-202d-4d41-bed3-cfaf04144fe6, recipient=+, channel=EMAIL
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=4b654130-852b-44fe-8f32-271ac9ea5e5d, recipient=RLC@, channel=IN_APP
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=b2048a63-9132-4994-b406-5413e00f8045, recipient=eSlRK1hL1vNR6Kju9G7v_Ck7hvWnAI-BiDMQTh.kp+.a9hxLi4nuWO+3XCEkV@jXkngiNmelV9XnsYAfYnJokFKw0fvGL__ujJGo_WR2R2g2Vi@T3P57bYhjJ2kn7f4PNjEtb.yes.4b1mjraw6mIEKk5-B+Yni9idnnCFscWqHxlJ42P_Z.g.hhLdrZSQa6CUQ+baSRmh9MkvH5uAqsl.jh_p5_kI.S-MNFPY5CDUyTXZx.aa1NfB3yMXRvUO5dGfacp0zWnax1uH0FbvhWLrO_xmySCTbQKehRN15Ak4IKL40p96C4vULiMmn, channel=IN_APP
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=de8ac3e0-0dac-403e-a8a3-ec70778494c6, recipient=+, channel=IN_APP
+13:11:13.831 [main] INFO com.notifier.core.DefaultNotificationService -- Notification sent: id=c50cdda4-ef18-4267-9e73-de0255b8fc0d, recipient=+, channel=EMAIL
+timestamp = 2026-06-21T13:11:13.832113, DefaultNotificationServiceProperties:property7 bodyNeverAppearsInLogEntries successPath = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 16         | # of all combined edge cases
+edge-cases#tried = 13         | # of edge cases tried in current run
+seed = 4907609400424140022    | random seed to reproduce generated values
+
+
+]]></system-out>
+  </testcase>
+  <testcase name="property1 blankSubjectIsRejectedBeforePersistence" classname="com.notifier.core.DefaultNotificationServiceProperties" time="0.007">
+    <system-out><![CDATA[timestamp = 2026-06-21T13:11:13.839368, DefaultNotificationServiceProperties:property1 blankSubjectIsRejectedBeforePersistence = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 24         | # of all combined edge cases
+edge-cases#tried = 16         | # of edge cases tried in current run
+seed = -1544101225812368336   | random seed to reproduce generated values
+
+
+]]></system-out>
+  </testcase>
+</testsuite>
